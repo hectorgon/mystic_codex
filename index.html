@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sri Devi Khadgamala Stotram - 3D Maha Meru Sadhana</title>
+    <meta name="description" content="An interactive, real-time 3D visualization of the sacred Maha Meru (Sri Yantra) synchronized to the chanting of the Khadgamala Stotram.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loading Overlay -->
+    <div id="loader-screen" class="loading-screen">
+        <div class="loader" id="loader-spinner"></div>
+        <h2>SRI CHAKRA</h2>
+        <p id="loader-text">Maha Meru Visualizer loading...</p>
+        <button id="btn-start-sadhana" class="btn-start-sadhana" style="display: none;">Begin Sadhana</button>
+    </div>
+
+    <!-- Hidden Audio element -->
+    <audio id="stotram-audio" src="corpus/Sri-Devi-Khadgamala-Stotram.mp3" preload="auto"></audio>
+
+    <!-- Canvas for Three.js -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Main Overlay App Container -->
+    <div class="app-container">
+        
+        <!-- Header -->
+        <header class="interactive">
+            <div class="logo-section">
+                <h1>KHADGAMALA STOTRAM</h1>
+                <p>3D Maha Meru Visual Sadhana</p>
+            </div>
+            <div class="controls-header">
+                <button id="btn-rotate" class="btn-header active">Auto Rotation</button>
+            </div>
+        </header>
+
+        <!-- Main Scene Overlay (Left Side) -->
+        <main class="main-display">
+            <!-- Active Avarana Information Card -->
+            <div id="avarana-card" class="avarana-card interactive">
+                <span id="avarana-tag" class="avarana-tag">Gupta Yogini</span>
+                <h3 id="avarana-name">First Enclosure</h3>
+                <h4 id="avarana-chakra">Trailokyamohana Chakra</h4>
+                <p id="avarana-description">Loading Avarana description...</p>
+            </div>
+            
+            <div class="info-hint">
+                Drag to orbit Meru • Scroll to zoom • Right-click + drag to pan
+            </div>
+        </main>
+
+        <!-- Active Lyrics Centered Overlay -->
+        <div id="active-lyrics-overlay" class="active-lyrics-overlay interactive">
+            <div class="lyrics-iast" id="overlay-iast">śrī dēvī prārthana</div>
+            <div class="lyrics-english" id="overlay-english">Prayer to the Auspicious Goddess</div>
+        </div>
+
+        <!-- Sidebar (Right Side) -->
+        <aside class="sidebar interactive">
+            <!-- Active Deity panel -->
+            <div class="deity-detail-panel">
+                <div class="deity-info" id="deity-info">Chant Section</div>
+                <h2 id="deity-title">Śrī Dēvī Prārthana</h2>
+                <div class="deity-translation" id="deity-translation">Invocation & Prayers</div>
+            </div>
+            
+            <!-- Scrolling Lyrics List -->
+            <div class="lyrics-container" id="lyrics-list">
+                <!-- Javascript will inject list items here -->
+            </div>
+        </aside>
+
+        <!-- Footer / Audio Player Controls -->
+        <footer class="interactive">
+            <div class="audio-controls">
+                
+                <!-- Play Button -->
+                <button id="btn-play" class="btn-control" aria-label="Play/Pause">
+                    <svg viewBox="0 0 24 24">
+                        <path d="M8 5v14l11-7z"/>
+                    </svg>
+                </button>
+
+                <!-- Playback timeline -->
+                <div class="playback-slider-container">
+                    <span id="time-current" class="time-display">00:00</span>
+                    <input type="range" id="slider-timeline" class="slider-timeline" min="0" max="100" value="0">
+                    <span id="time-total" class="time-display">05:52</span>
+                </div>
+
+                <!-- Volume control -->
+                <div class="volume-container">
+                    <span class="volume-icon">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+                        </svg>
+                    </span>
+                    <input type="range" id="slider-volume" class="slider-volume" min="0" max="100" value="80">
+                </div>
+
+                <!-- Real-time Frequency visualizer spectrum -->
+                <canvas id="visualizer-canvas" width="120" height="30"></canvas>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- CDN Libraries: Three.js and OrbitControls -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+    <!-- App scripts -->
+    <script src="stotram_data.js?v=1.2"></script>
+    <script src="mahameru.js?v=1.2"></script>
+    <script src="app.js?v=1.2"></script>
+</body>
+</html>

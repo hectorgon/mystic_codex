@@ -220,3 +220,7 @@ __marimo__/
 # Corpus data
 corpus/
 corpus_index/
+
+# Local workspace temporary files
+scratch/
+output/
