@@ -1,0 +1,684 @@
+{
+  "_bundle_meta": {
+    "bundle": "05_evidence_and_revisions",
+    "scope": "public_fair_use_sample",
+    "max_quote_chars": 206
+  },
+  "evidence_passages": [
+    {
+      "id": "ev_arch_01",
+      "source_id": "src_architecture_charter",
+      "locator_type": "page_range",
+      "page_start": 1,
+      "page_end": 2,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Archive design documents transatlantic Orisha and Vodun ethnobotany without collapsing distinct African and Afro-diasporic religious systems.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Non-collapsing epistemic principle",
+      "access_policy_id": "pol_public_open_ai_optin"
+    },
+    {
+      "id": "ev_arch_02",
+      "source_id": "src_architecture_charter",
+      "locator_type": "page_range",
+      "page_start": 3,
+      "page_end": 5,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Each archival record integrates seven layers: identity/language, people/authority, place/ecology, practice/meaning, media/sources, permissions/access, and append-only revision.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Seven-layer schema principle",
+      "access_policy_id": "pol_public_open_ai_optin"
+    },
+    {
+      "id": "ev_arch_03",
+      "source_id": "src_architecture_charter",
+      "locator_type": "page_range",
+      "page_start": 5,
+      "page_end": 5,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Item-level consent tracks 8 granular permissions including explicit AI training opt-out, 4 access tiers, protected coordinates, and a non-documentation refusal log.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Granular consent architecture",
+      "access_policy_id": "pol_public_open_ai_optin"
+    },
+    {
+      "id": "ev_florez_s01",
+      "source_id": "src_modern_art_brujeria",
+      "locator_type": "page_range",
+      "page_start": 28,
+      "page_end": 34,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Florez (2022, pp. 28–34) outlines energizing Agua Florida with basil, siguaraya, vencedor, rompe saraguey, yerba buena, and tobacco breath activation.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Fair-use bibliographic summary",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_florez_s02",
+      "source_id": "src_modern_art_brujeria",
+      "locator_type": "page_range",
+      "page_start": 58,
+      "page_end": 64,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Florez (2022, pp. 58–64) notes male/female rue, restricts acutely toxic Brugmansia strictly to diluted vibrational Mother essence, and flags white sage conservation.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Harm reduction & conservation note",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_florez_s03",
+      "source_id": "src_modern_art_brujeria",
+      "locator_type": "page_range",
+      "page_start": 166,
+      "page_end": 170,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Florez (2022, pp. 166–170) credits an Ecuadorian curandera's permission for an Anima Sola susto/PTSD working substituting yerba buena for Andean pumín.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Consented lineage adaptation & substitution",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_florez_s04",
+      "source_id": "src_modern_art_brujeria",
+      "locator_type": "page_range",
+      "page_start": 18,
+      "page_end": 81,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Florez (2022, pp. 9–26, 78–81) documents opening water libation, seven/nine-glass bóveda tending, and two-phase space clearing sealed with a 5-point oil pattern.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Ritual structure citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_qm_s01",
+      "source_id": "src_afro_cuban_herbalism",
+      "locator_type": "page_range",
+      "page_start": 20,
+      "page_end": 192,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Quiros-Moran (2003) records Anamú (Petiveria alliacea) as excluded from omiero and taboo for Obatalá/Yemayá (p. 20), and Tua Tua (Jatropha gossypiifolia) under Oshún/Obatalá/Yemayá (pp. 91, 192).",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Lukumí taboo & ownership citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_qm_s02",
+      "source_id": "src_afro_cuban_herbalism",
+      "locator_type": "page_range",
+      "page_start": 163,
+      "page_end": 172,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Quiros-Moran (2003) identifies Prodigiosa/Ewé Dúndún as one of five essential omiero plants (pp. 171–172) and notes Peonía leaf substitutes for any of the five (p. 163).",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Essential omiero & substitution citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_umb_s01",
+      "source_id": "src_umbanda_ethnobotany_ref",
+      "locator_type": "page_range",
+      "page_start": 1,
+      "page_end": 2,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Umbanda ethnobotanical records pair Portuguese/Yorùbá names with multi-species complexes (Arrebenta-cavalo Solanum spp., Aroeira Schinus/Myracrodruon) and toxic alerts (Pinhão Roxo, Trombeta).",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Taxonomic ambiguity & toxicity citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_verger_s01",
+      "source_id": "src_verger_ewe",
+      "locator_type": "page_range",
+      "page_start": 296,
+      "page_end": 367,
+      "language_iso639_3": "yor",
+      "verbatim_quote": "Verger (1995) #254 (Òdí méji): 'Àjé òfòlé l'ó ní won kò níílè fò lé mi.' #332 (Ogbè òbàrà): 'Ojúúsájú mú rere se isajú mi.'",
+      "translation_en": "Àjé òfòlé says witches cannot perch on me (#254); Ojúúsájú [Petiveria alliacea], favor me with good fortune (#332).",
+      "do_not_translate": 0,
+      "context_note": "Brief fair-use ofọ̀ / verbo atuante citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_popoola_s01",
+      "source_id": "src_popoola_101_medicinas",
+      "locator_type": "page_range",
+      "page_start": 7,
+      "page_end": 8,
+      "language_iso639_3": "yor",
+      "verbatim_quote": "Popoola (2015, #4, Ògúndá Bédé): 'Àbá ti àbàmodá bá dá ni Òrìsà n gbà' — washing Èṣù Yangi with Ewé Abàmodá (Bryophyllum/Kalanchoe pinnata).",
+      "translation_en": "It is the proposal of Abàmodá that the Òrìṣà accepts.",
+      "do_not_translate": 0,
+      "context_note": "Brief fair-use Ifá àkọ́ṣẹ̀ citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_veiga2020_s01",
+      "source_id": "src_exu_veiga_2020",
+      "locator_type": "paragraph_index",
+      "page_start": 14,
+      "page_end": 33,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Veiga (2020) contrasts Yorùbá Yangi/Bará theology with colonial demonization, Ketu vs Umbanda Exu distinctions, and notes Verger's 1940s subject Sofia de Mavambo belonged to Angola nation (Tumba Junsara).",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Peer-reviewed visual/theological analysis citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_veiga2014_s01",
+      "source_id": "src_veiga_procopio_2014",
+      "locator_type": "page_range",
+      "page_start": 80,
+      "page_end": 94,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Veiga (2014, pp. 80, 93–94) documents shredded oil-palm fronds (mariwô, Elaeis guineensis) guarding doorways for Ogum and periodic herbal ossé cleansing of terreiro shrines.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Bahian Candomblé botanical ritual citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_candido_s01",
+      "source_id": "src_candido_osanyin_2024",
+      "locator_type": "page_range",
+      "page_start": 35,
+      "page_end": 107,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Cândido (2024, pp. 35, 106–107) cites Ilé-Ifẹ̀ Egbéwolé elder Olúwo Àsápèòlá: Àrònì is an epithet of Òsányìn, gin (never tobacco) is offered at Ìta Òrun, and Brazilian tobacco traces to Guarani Jaxy Jaterê.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Lineage contrast citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_awolalu_s01",
+      "source_id": "src_awolalu_1979",
+      "locator_type": "page_range",
+      "page_start": 48,
+      "page_end": 74,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "Awolalu (1979, pp. 48–49, 73–74) documents sacred spirit trees (Ìrókò) and the olóògùn harvest protocol invoking Ọ̀sanyìn with broken kola, white calico, incantations, and silence on the walk home.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Yorùbá harvest protocol citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_delatorre_s01",
+      "source_id": "src_de_la_torre_2004",
+      "locator_type": "page_range",
+      "page_start": 130,
+      "page_end": 135,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "De La Torre (2004, pp. 130–135) emphasizes plant sentience ('every plant is alive, complete with personality... infused with ashé'), harvest permission, and omiero combining 21–121 herbs.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Lukumí plant ontology citation",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ev_gov_community_01",
+      "source_id": "src_veiga_procopio_2014",
+      "locator_type": "paragraph_index",
+      "page_start": 1,
+      "page_end": 1,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "[COMMUNITY-LIMITED FIXTURE] Synthetic house teaching note restricted to authenticated members; must never appear in public search.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Governance isolation test (community_limited)",
+      "access_policy_id": "pol_community_limited_house"
+    },
+    {
+      "id": "ev_gov_restricted_01",
+      "source_id": "src_sample_legacy_video",
+      "locator_type": "av_timecode",
+      "page_start": null,
+      "page_end": null,
+      "language_iso639_3": "eng",
+      "verbatim_quote": "[RESTRICTED VAULT FIXTURE] Synthetic unverified legacy AV stub quarantined pending consent; must never appear in public views or AI exports.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "context_note": "Governance isolation test (restricted)",
+      "access_policy_id": "pol_restricted_legacy_vault"
+    }
+  ],
+  "entity_evidence_links": [
+    {
+      "id": "eel_ev_arch_01_1",
+      "entity_type": "being",
+      "entity_id": "being_esu_yoruba",
+      "evidence_passage_id": "ev_arch_01",
+      "claim_aspect": "epistemic_scope"
+    },
+    {
+      "id": "eel_ev_arch_01_2",
+      "entity_type": "being",
+      "entity_id": "being_papa_legba_vodou",
+      "evidence_passage_id": "ev_arch_01",
+      "claim_aspect": "epistemic_scope"
+    },
+    {
+      "id": "eel_ev_arch_02_1",
+      "entity_type": "plant",
+      "entity_id": "plant_kalanchoe_pinnata",
+      "evidence_passage_id": "ev_arch_02",
+      "claim_aspect": "schema_layer"
+    },
+    {
+      "id": "eel_ev_arch_03_1",
+      "entity_type": "ritual",
+      "entity_id": "rit_lukumi_omiero_consecration",
+      "evidence_passage_id": "ev_arch_03",
+      "claim_aspect": "refusal_boundary"
+    },
+    {
+      "id": "eel_ev_florez_s01_1",
+      "entity_type": "spell",
+      "entity_id": "spell_florez_01_energized_af",
+      "evidence_passage_id": "ev_florez_s01",
+      "claim_aspect": "recipe"
+    },
+    {
+      "id": "eel_ev_florez_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_ocimum_basilicum",
+      "evidence_passage_id": "ev_florez_s01",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_florez_s01_3",
+      "entity_type": "plant",
+      "entity_id": "plant_trichilia_havanensis",
+      "evidence_passage_id": "ev_florez_s01",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_florez_s02_1",
+      "entity_type": "spell",
+      "entity_id": "spell_florez_06_mother_essence",
+      "evidence_passage_id": "ev_florez_s02",
+      "claim_aspect": "safety"
+    },
+    {
+      "id": "eel_ev_florez_s02_2",
+      "entity_type": "plant",
+      "entity_id": "plant_brugmansia_spp",
+      "evidence_passage_id": "ev_florez_s02",
+      "claim_aspect": "safety"
+    },
+    {
+      "id": "eel_ev_florez_s02_3",
+      "entity_type": "plant",
+      "entity_id": "plant_salvia_apiana",
+      "evidence_passage_id": "ev_florez_s02",
+      "claim_aspect": "conservation"
+    },
+    {
+      "id": "eel_ev_florez_s03_1",
+      "entity_type": "spell",
+      "entity_id": "spell_florez_19_anima_sola_candle",
+      "evidence_passage_id": "ev_florez_s03",
+      "claim_aspect": "lineage_consent"
+    },
+    {
+      "id": "eel_ev_florez_s03_2",
+      "entity_type": "substitution",
+      "entity_id": "sub_pumin_yerba_buena",
+      "evidence_passage_id": "ev_florez_s03",
+      "claim_aspect": "authority"
+    },
+    {
+      "id": "eel_ev_florez_s03_3",
+      "entity_type": "ailment",
+      "entity_id": "ail_susto_espanto",
+      "evidence_passage_id": "ev_florez_s03",
+      "claim_aspect": "nosology"
+    },
+    {
+      "id": "eel_ev_florez_s04_1",
+      "entity_type": "ritual",
+      "entity_id": "rit_florez_01_libation",
+      "evidence_passage_id": "ev_florez_s04",
+      "claim_aspect": "procedure"
+    },
+    {
+      "id": "eel_ev_florez_s04_2",
+      "entity_type": "ritual",
+      "entity_id": "rit_florez_06_boveda_service",
+      "evidence_passage_id": "ev_florez_s04",
+      "claim_aspect": "procedure"
+    },
+    {
+      "id": "eel_ev_florez_s04_3",
+      "entity_type": "ritual",
+      "entity_id": "rit_florez_10_space_clearing_5point",
+      "evidence_passage_id": "ev_florez_s04",
+      "claim_aspect": "procedure"
+    },
+    {
+      "id": "eel_ev_qm_s01_1",
+      "entity_type": "plant",
+      "entity_id": "plant_petiveria_alliacea",
+      "evidence_passage_id": "ev_qm_s01",
+      "claim_aspect": "taboo"
+    },
+    {
+      "id": "eel_ev_qm_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_jatropha_gossypiifolia",
+      "evidence_passage_id": "ev_qm_s01",
+      "claim_aspect": "ownership"
+    },
+    {
+      "id": "eel_ev_qm_s02_1",
+      "entity_type": "plant",
+      "entity_id": "plant_kalanchoe_pinnata",
+      "evidence_passage_id": "ev_qm_s02",
+      "claim_aspect": "omiero"
+    },
+    {
+      "id": "eel_ev_qm_s02_2",
+      "entity_type": "plant",
+      "entity_id": "plant_abrus_precatorius",
+      "evidence_passage_id": "ev_qm_s02",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_qm_s02_3",
+      "entity_type": "substitution",
+      "entity_id": "sub_peonia_omiero",
+      "evidence_passage_id": "ev_qm_s02",
+      "claim_aspect": "rule"
+    },
+    {
+      "id": "eel_ev_umb_s01_1",
+      "entity_type": "plant",
+      "entity_id": "plant_solanum_palinacanthum",
+      "evidence_passage_id": "ev_umb_s01",
+      "claim_aspect": "taxonomy"
+    },
+    {
+      "id": "eel_ev_umb_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_schinus_terebinthifolia",
+      "evidence_passage_id": "ev_umb_s01",
+      "claim_aspect": "taxonomy"
+    },
+    {
+      "id": "eel_ev_umb_s01_3",
+      "entity_type": "plant",
+      "entity_id": "plant_jatropha_gossypiifolia",
+      "evidence_passage_id": "ev_umb_s01",
+      "claim_aspect": "ownership"
+    },
+    {
+      "id": "eel_ev_umb_s01_4",
+      "entity_type": "being",
+      "entity_id": "being_exu_umbanda",
+      "evidence_passage_id": "ev_umb_s01",
+      "claim_aspect": "plants"
+    },
+    {
+      "id": "eel_ev_verger_s01_1",
+      "entity_type": "spell",
+      "entity_id": "spell_verger_254_iyami",
+      "evidence_passage_id": "ev_verger_s01",
+      "claim_aspect": "ofo"
+    },
+    {
+      "id": "eel_ev_verger_s01_2",
+      "entity_type": "spell",
+      "entity_id": "spell_verger_332_orire_soap",
+      "evidence_passage_id": "ev_verger_s01",
+      "claim_aspect": "ofo"
+    },
+    {
+      "id": "eel_ev_verger_s01_3",
+      "entity_type": "plant",
+      "entity_id": "plant_croton_zambesicus",
+      "evidence_passage_id": "ev_verger_s01",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_verger_s01_4",
+      "entity_type": "plant",
+      "entity_id": "plant_petiveria_alliacea",
+      "evidence_passage_id": "ev_verger_s01",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_popoola_s01_1",
+      "entity_type": "spell",
+      "entity_id": "spell_popoola_04_esu_yangi",
+      "evidence_passage_id": "ev_popoola_s01",
+      "claim_aspect": "ofo"
+    },
+    {
+      "id": "eel_ev_popoola_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_kalanchoe_pinnata",
+      "evidence_passage_id": "ev_popoola_s01",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_veiga2020_s01_1",
+      "entity_type": "being",
+      "entity_id": "being_esu_yoruba",
+      "evidence_passage_id": "ev_veiga2020_s01",
+      "claim_aspect": "theology"
+    },
+    {
+      "id": "eel_ev_veiga2020_s01_2",
+      "entity_type": "being",
+      "entity_id": "being_exu_candomble_ketu",
+      "evidence_passage_id": "ev_veiga2020_s01",
+      "claim_aspect": "initiation_debate"
+    },
+    {
+      "id": "eel_ev_veiga2020_s01_3",
+      "entity_type": "being",
+      "entity_id": "being_mavambo_angola",
+      "evidence_passage_id": "ev_veiga2020_s01",
+      "claim_aspect": "provenance_critique"
+    },
+    {
+      "id": "eel_ev_veiga2014_s01_1",
+      "entity_type": "plant",
+      "entity_id": "plant_elaeis_guineensis",
+      "evidence_passage_id": "ev_veiga2014_s01",
+      "claim_aspect": "materia_ase"
+    },
+    {
+      "id": "eel_ev_veiga2014_s01_2",
+      "entity_type": "ritual",
+      "entity_id": "rit_bahia_osse_shrine_cleansing",
+      "evidence_passage_id": "ev_veiga2014_s01",
+      "claim_aspect": "procedure"
+    },
+    {
+      "id": "eel_ev_candido_s01_1",
+      "entity_type": "being",
+      "entity_id": "being_osayin_orisha",
+      "evidence_passage_id": "ev_candido_s01",
+      "claim_aspect": "lineage_authority"
+    },
+    {
+      "id": "eel_ev_candido_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_nicotiana_tabacum",
+      "evidence_passage_id": "ev_candido_s01",
+      "claim_aspect": "taboo"
+    },
+    {
+      "id": "eel_ev_candido_s01_3",
+      "entity_type": "ritual",
+      "entity_id": "rit_egbewole_ita_orun",
+      "evidence_passage_id": "ev_candido_s01",
+      "claim_aspect": "procedure"
+    },
+    {
+      "id": "eel_ev_awolalu_s01_1",
+      "entity_type": "ritual",
+      "entity_id": "rit_yoruba_oloogun_harvest",
+      "evidence_passage_id": "ev_awolalu_s01",
+      "claim_aspect": "procedure"
+    },
+    {
+      "id": "eel_ev_awolalu_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_milicia_excelsa",
+      "evidence_passage_id": "ev_awolalu_s01",
+      "claim_aspect": "sacred_tree"
+    },
+    {
+      "id": "eel_ev_delatorre_s01_1",
+      "entity_type": "ritual",
+      "entity_id": "rit_lukumi_omiero_consecration",
+      "evidence_passage_id": "ev_delatorre_s01",
+      "claim_aspect": "ontology"
+    },
+    {
+      "id": "eel_ev_delatorre_s01_2",
+      "entity_type": "plant",
+      "entity_id": "plant_ceiba_pentandra",
+      "evidence_passage_id": "ev_delatorre_s01",
+      "claim_aspect": "sacred_tree"
+    },
+    {
+      "id": "eel_ev_gov_community_01_1",
+      "entity_type": "spell",
+      "entity_id": "spell_gov_community_terreiro_demo",
+      "evidence_passage_id": "ev_gov_community_01",
+      "claim_aspect": "governance"
+    },
+    {
+      "id": "eel_ev_gov_restricted_01_1",
+      "entity_type": "spell",
+      "entity_id": "spell_gov_restricted_legacy_demo",
+      "evidence_passage_id": "ev_gov_restricted_01",
+      "claim_aspect": "governance"
+    }
+  ],
+  "interpretations_and_disputes": [
+    {
+      "id": "disp_exu_ketu_initiation",
+      "entity_type": "being",
+      "entity_id": "being_exu_candomble_ketu",
+      "topic": "Direct Initiation into Exu in Bahian Candomblé Ketu Houses",
+      "position_summary": "Founding Ketu houses historically initiated children of Exu into Ogun; contemporary Africanized houses increasingly initiate directly into Exu (Veiga, 2020).",
+      "tradition_id": "trad_candomble_ketu",
+      "authority_person_id": "person_rychelmy_veiga_author",
+      "source_id": "src_exu_veiga_2020",
+      "dispute_status": "coexisting_lineage_views",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "disp_verger_sofia_mavambo",
+      "entity_type": "being",
+      "entity_id": "being_mavambo_angola",
+      "topic": "Nation Attribution of Pierre Verger's 1940s Exu Portrait",
+      "position_summary": "Oral history documented by Veiga (2020) records that the photographed iaô (Sofia de Mavambo) was initiated in the Angola nation (Tumba Junsara) rather than Ketu.",
+      "tradition_id": "trad_candomble_angola",
+      "authority_person_id": "person_rychelmy_veiga_author",
+      "source_id": "src_exu_veiga_2020",
+      "dispute_status": "historical_critique",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "disp_osanyin_tobacco_syncretism",
+      "entity_type": "being",
+      "entity_id": "being_osayin_orisha",
+      "topic": "Òsányìn vs Àrònì, Saci-Pererê & Forest Tobacco Offerings",
+      "position_summary": "Brazilian forest-edge tobacco offerings reflect Guarani Jaxy Jaterê syncretism, whereas Ilé-Ifẹ̀ Egbéwolé elder Olúwo Àsápèòlá teaches gin (never tobacco) at the indoor Ìta Òrun oracle (Cândido, 2024).",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "authority_person_id": "person_oluwo_asapeola",
+      "source_id": "src_candido_osanyin_2024",
+      "dispute_status": "coexisting_lineage_views",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "disp_jatropha_cross_tradition_owner",
+      "entity_type": "plant",
+      "entity_id": "plant_jatropha_gossypiifolia",
+      "topic": "Divergent Orisha Ownership of Jatropha gossypiifolia (Brazil vs Cuba)",
+      "position_summary": "Assigned to Exu (Pinhão Roxo / Ewé Bòtúje Pupa) in Brazilian Umbanda, yet to Oshún / Obatalá / Yemayá (Tua Tua) in Afro-Cuban Lukumí (Quiros-Moran, 2003).",
+      "tradition_id": "trad_umbanda",
+      "authority_person_id": "person_dalia_quiros_moran",
+      "source_id": "src_umbanda_ethnobotany_ref",
+      "dispute_status": "coexisting_lineage_views",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "disp_petiveria_sacred_vs_taboo",
+      "entity_type": "plant",
+      "entity_id": "plant_petiveria_alliacea",
+      "topic": "Petiveria alliacea: Yorùbá Oríre / Umbanda Guiné vs Lukumí Taboo",
+      "position_summary": "Used in Yorùbá Oríre soap (Verger #332) and Umbanda Exu washes (Guiné), yet excluded from Lukumí omiero and taboo for children of Obatalá and Yemayá (Quiros-Moran, 2003, p. 20).",
+      "tradition_id": "trad_lukumi_orisha",
+      "authority_person_id": "person_dalia_quiros_moran",
+      "source_id": "src_afro_cuban_herbalism",
+      "dispute_status": "coexisting_lineage_views",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "disp_arrebenta_cavalo_complex",
+      "entity_type": "plant",
+      "entity_id": "plant_solanum_palinacanthum",
+      "topic": "Multi-Species Botanical Complex Under 'Arrebenta-Cavalo / Ewé Bòbó'",
+      "position_summary": "Vernacular 'Arrebenta-cavalo' maps regionally to Solanum palinacanthum, S. capsicoides, or S. aculeatissimum; herbarium vouchers are needed for exact determination.",
+      "tradition_id": "trad_umbanda",
+      "authority_person_id": null,
+      "source_id": "src_umbanda_ethnobotany_ref",
+      "dispute_status": "taxonomic_ambiguity_open",
+      "access_policy_id": "pol_public_ref_no_ai"
+    }
+  ],
+  "record_revisions": [
+    {
+      "id": "rev_prodigiosa_v1",
+      "entity_type": "plant",
+      "entity_id": "plant_kalanchoe_pinnata",
+      "version_number": 1,
+      "change_type": "initial_ingest",
+      "snapshot_json": {
+        "note": "Mapped Bryophyllum pinnatum (Verger/Quiros-Moran/Popoola), Kalanchoe pinnata & K. daigremontiana (Florez), and K. crenata (Verger Òdúndún) via plant_taxon_mappings."
+      },
+      "changed_by_person_id": "person_archive_steward",
+      "rationale": "Demonstrates append-only multi-species taxonomic provenance without collapsing distinct binomials.",
+      "review_status": "verified"
+    },
+    {
+      "id": "rev_petiveria_v1",
+      "entity_type": "plant",
+      "entity_id": "plant_petiveria_alliacea",
+      "version_number": 1,
+      "change_type": "initial_ingest",
+      "snapshot_json": {
+        "cross_linked_names": [
+          "Anamú",
+          "Guiné",
+          "Ewé Ojúúsájú"
+        ],
+        "traditions": [
+          "Lukumí",
+          "Umbanda",
+          "Yorùbá"
+        ]
+      },
+      "changed_by_person_id": "person_archive_steward",
+      "rationale": "Preserves divergent ritual rules side-by-side in plant_tradition_profiles.",
+      "review_status": "verified"
+    }
+  ]
+}
