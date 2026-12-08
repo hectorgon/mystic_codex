@@ -1,0 +1,1037 @@
+{
+  "_bundle_meta": {
+    "bundle": "04_spells_rituals_prayers",
+    "scope": "public_fair_use_sample"
+  },
+  "spells_and_remedies": [
+    {
+      "id": "spell_florez_01_energized_af",
+      "title": "Store-Bought Energized Agua Florida",
+      "alternate_titles_json": [],
+      "category": "spiritual_cologne_agua",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "region_context": "Americas Diaspora",
+      "purpose_summary": "Transforms commercial Murray & Lanman Florida Water into a living, consecrated cleansing and road-opening cologne (Florez, pp. 28–34).",
+      "preparation_overview": "Infuse store-bought Agua Florida with five awakened whole/crushed botanicals and blow tobacco smoke to activate.",
+      "maceration_or_timing": "Steep 10–14 days in a dark cool place before straining.",
+      "disposal_protocol": "Compost or return spent herbs to a natural crossroads or earth.",
+      "safety_and_taboo_notes": "Flammable alcohol base; keep away from open flames.",
+      "odu_ifa_correlate": null,
+      "lineage_author_person_id": "person_lou_florez",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "spell_florez_06_mother_essence",
+      "title": "Botanical Spiritual Essences ('Mother' Essence)",
+      "alternate_titles_json": [],
+      "category": "botanical_essence",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "region_context": "Americas Diaspora",
+      "purpose_summary": "Safe solar/lunar vibrational extraction capturing the spiritual imprint of toxic or delicate flowers such as Brugmansia without toxic alkaloids (Florez, pp. 61–63).",
+      "preparation_overview": "Float intact flower gently on clear spring water in a crystal bowl under sunlight or moonlight for 3–4 hours without crushing stem/sap; preserve 1:1 with brandy/alcohol.",
+      "maceration_or_timing": "3–4 hours solar or lunar infusion.",
+      "disposal_protocol": "Return flower untouched to earth with thanks; wash hands thoroughly.",
+      "safety_and_taboo_notes": "CRITICAL HARM REDUCTION: For acutely toxic species (Brugmansia), NEVER crush plant tissue into water and NEVER ingest.",
+      "odu_ifa_correlate": null,
+      "lineage_author_person_id": "person_lou_florez",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "spell_florez_19_anima_sola_candle",
+      "title": "Anima Sola Candle Working (Ecuador-Inspired PTSD & Soul Loss)",
+      "alternate_titles_json": [],
+      "category": "candle_working",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "region_context": "Ecuador / US Diaspora (Adapted with Permission)",
+      "purpose_summary": "Deep trauma and soul-loss (susto/PTSD) candle petition to the Anima Sola shared by Florez with explicit permission from an Ecuadorian Curandera, including diasporic herbal substitution (pp. 166–170).",
+      "preparation_overview": "Dress a vigil candle with Chilca, Pumín (or diaspora substitute Yerba Buena), Devil's Shoestring, and Petition paper; offer cool water alongside the flame.",
+      "maceration_or_timing": "7-day continuous vigil with daily prayer and refreshed cool water.",
+      "disposal_protocol": "Dispose of wax remnants cleanly away from home; pour water to living earth.",
+      "safety_and_taboo_notes": "Candle fire safety: burn inside water-filled heatproof basin; keep herbs minimal near wick.",
+      "odu_ifa_correlate": null,
+      "lineage_author_person_id": "person_ecuadorian_curandera",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "spell_verger_254_iyami",
+      "title": "Ìdáàbòbò Lọ́wọ́ Ìyàmi (Protection Against the Ìyàmi / Witches — Verger #254)",
+      "alternate_titles_json": [],
+      "category": "protective_ward_idaabobo",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "region_context": "Nigeria / Benin",
+      "purpose_summary": "Yorùbá protective preparation shielding a household and body from nocturnal witchcraft (Ìyàmi / Àjẹ́) anchored to Odù Òdí Méjì (Verger, pp. 296–297 / PDF pp. 305–306).",
+      "preparation_overview": "Calcining Ewé Àjé òfòlé (Croton zambesicus) and partner leaves/seeds into black powder, imprinting Odù Òdí Méjì, suspending in a lidded pot with palm oils and shea butter, rubbing on body for 7 days.",
+      "maceration_or_timing": "Apply for 7 consecutive days.",
+      "disposal_protocol": "Keep hung in lidded clay pot pierced with black and white thread.",
+      "safety_and_taboo_notes": "Traditional Yorùbá liturgical preparation; documented strictly for archival preservation.",
+      "odu_ifa_correlate": "Òdí Méjì (4)",
+      "lineage_author_person_id": "person_pierre_verger",
+      "source_id": "src_verger_ewe",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "spell_verger_332_orire_soap",
+      "title": "Oríre (Good Fortune Black Soap — Verger #332)",
+      "alternate_titles_json": [],
+      "category": "yoruba_oogun_remedy",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "region_context": "Nigeria / Benin",
+      "purpose_summary": "Beneficial Àwúre black soap attracting good fortune using Petiveria alliacea under its esoteric Yorùbá name Ewé Ojúúsájú (Verger, pp. 366–367 / PDF pp. 377–379).",
+      "preparation_overview": "Pound Ewé Ojúúsájú, Ewé Asáwáwá, Ewé Òmini, and Ewé Oríjin into African black soap (ọṣẹ dúdú), recite ofọ̀ under Odù Ogbè Òbàrà, and bathe.",
+      "maceration_or_timing": "Daily ritual bathing.",
+      "disposal_protocol": "External soap bath only.",
+      "safety_and_taboo_notes": "External soap use only (Petiveria alliacea contraindicated internally in pregnancy).",
+      "odu_ifa_correlate": "Ogbè Òbàrà (22)",
+      "lineage_author_person_id": "person_pierre_verger",
+      "source_id": "src_verger_ewe",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "spell_popoola_04_esu_yangi",
+      "title": "Popoola #4 — Consecrating Èṣù Yangi with Ewé Abàmodá (Ògúndá Bédé)",
+      "alternate_titles_json": [],
+      "category": "ifa_akose_medicina",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "region_context": "Nigeria (Ifá Tradition)",
+      "purpose_summary": "Ifá liturgy for washing and establishing an Èṣù Yangi laterite stone sent on spiritual errands, anchored in Odù Ògúndá Bédé (Popoola, PDF pp. 7–8).",
+      "preparation_overview": "Mash Ewé Abàmodá (Bryophyllum/Kalanchoe pinnata) in water to wash the Yangi stone; imprint Ògúndá Bédé into powdered sulfur (imí ọjọ́) while chanting.",
+      "maceration_or_timing": "Initiated Babaláwo consecration rite.",
+      "disposal_protocol": "Yangi stone set atop consecrated leaves in earth.",
+      "safety_and_taboo_notes": "Initiated Ifá priestly protocol only (Popoola p. 150).",
+      "odu_ifa_correlate": "Ògúndá Bédé (Ògúndá Ogbè)",
+      "lineage_author_person_id": "person_solagbade_popoola",
+      "source_id": "src_popoola_101_medicinas",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "spell_gov_community_terreiro_demo",
+      "title": "Internal Terreiro Teaching Wash (Community-Limited Governance Fixture)",
+      "alternate_titles_json": [],
+      "category": "cleansing_bath_despojo",
+      "tradition_id": "trad_candomble_ketu",
+      "region_context": "Bahia, Brazil",
+      "purpose_summary": "Prototype governance fixture demonstrating community_limited tier isolation (visible ONLY to authenticated house members and stewards; excluded from public views & FTS5).",
+      "preparation_overview": "Placeholder internal house study record — intentionally omits initiatory song texts per Non-Documentation Log.",
+      "maceration_or_timing": "House calendar.",
+      "disposal_protocol": "Internal house stewardship.",
+      "safety_and_taboo_notes": "Not for public publication or AI training.",
+      "odu_ifa_correlate": null,
+      "lineage_author_person_id": "person_house_elder_sample",
+      "source_id": "src_veiga_procopio_2014",
+      "access_policy_id": "pol_community_limited_house"
+    },
+    {
+      "id": "spell_gov_restricted_legacy_demo",
+      "title": "Legacy Video Cleaning Working (Restricted Vault Fixture — Pending Clearance)",
+      "alternate_titles_json": [],
+      "category": "cleansing_bath_despojo",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "region_context": "Unverified Legacy Provenance",
+      "purpose_summary": "Synthetic governance fixture bound to legacy_ritual_video_sample.mp4 held in restricted vault pending consent; MUST return 0 public hits.",
+      "preparation_overview": "Quarantined legacy audiovisual record awaiting Stage 6 contributor verification.",
+      "maceration_or_timing": "Pending clearance.",
+      "disposal_protocol": "Sealed vault.",
+      "safety_and_taboo_notes": "Restricted until consent verified.",
+      "odu_ifa_correlate": null,
+      "lineage_author_person_id": null,
+      "source_id": "src_sample_legacy_video",
+      "access_policy_id": "pol_restricted_legacy_vault"
+    }
+  ],
+  "spell_ingredients": [
+    {
+      "id": "ing_spell_florez_01_energized_af_1",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 1,
+      "plant_id": null,
+      "materia_id": "mat_agua_florida",
+      "free_text_name": "Store-bought Agua Florida",
+      "plant_part": "liquid",
+      "preparation_form": "commercial_base",
+      "quantity_text": "1 bottle (7.5 oz)",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_florez_01_energized_af_2",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 2,
+      "plant_id": "plant_ocimum_basilicum",
+      "materia_id": null,
+      "free_text_name": "Basil (Albahaca)",
+      "plant_part": "leaf",
+      "preparation_form": "fresh_or_dried",
+      "quantity_text": "1 small handful",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_01_energized_af_3",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 3,
+      "plant_id": "plant_trichilia_havanensis",
+      "materia_id": null,
+      "free_text_name": "Siguaraya",
+      "plant_part": "leaf",
+      "preparation_form": "dried",
+      "quantity_text": "1 pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_01_energized_af_4",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 4,
+      "plant_id": "plant_zanthoxylum_pistacifolium",
+      "materia_id": null,
+      "free_text_name": "Vencedor",
+      "plant_part": "leaf",
+      "preparation_form": "dried",
+      "quantity_text": "1 pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_01_energized_af_5",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 5,
+      "plant_id": "plant_chromolaena_odorata",
+      "materia_id": null,
+      "free_text_name": "Rompe saraguey",
+      "plant_part": "leaf",
+      "preparation_form": "dried",
+      "quantity_text": "1 pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_01_energized_af_6",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 6,
+      "plant_id": "plant_clinopodium_douglasii",
+      "materia_id": null,
+      "free_text_name": "Yerba buena",
+      "plant_part": "leaf",
+      "preparation_form": "fresh_or_dried",
+      "quantity_text": "1 pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_01_energized_af_7",
+      "spell_id": "spell_florez_01_energized_af",
+      "ingredient_order": 7,
+      "plant_id": "plant_nicotiana_tabacum",
+      "materia_id": null,
+      "free_text_name": "Tobacco (cigar smoke)",
+      "plant_part": "smoke",
+      "preparation_form": "burned",
+      "quantity_text": "3 puffs",
+      "ingredient_role": "catalyst"
+    },
+    {
+      "id": "ing_spell_florez_06_mother_essence_1",
+      "spell_id": "spell_florez_06_mother_essence",
+      "ingredient_order": 1,
+      "plant_id": "plant_brugmansia_spp",
+      "materia_id": null,
+      "free_text_name": "Selected intact blossom (e.g. Brugmansia)",
+      "plant_part": "flower",
+      "preparation_form": "fresh_intact",
+      "quantity_text": "1–3 blossoms",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_06_mother_essence_2",
+      "spell_id": "spell_florez_06_mother_essence",
+      "ingredient_order": 2,
+      "plant_id": null,
+      "materia_id": "mat_ocean_river_spring_water",
+      "free_text_name": "Pure spring water",
+      "plant_part": "liquid",
+      "preparation_form": "water",
+      "quantity_text": "1 glass bowl",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_florez_06_mother_essence_3",
+      "spell_id": "spell_florez_06_mother_essence",
+      "ingredient_order": 3,
+      "plant_id": null,
+      "materia_id": "mat_everclear_alcohol",
+      "free_text_name": "Brandy or neutral alcohol preservative",
+      "plant_part": "liquid",
+      "preparation_form": "alcohol",
+      "quantity_text": "equal volume (1:1)",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_florez_19_anima_sola_candle_1",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "ingredient_order": 1,
+      "plant_id": null,
+      "materia_id": "mat_candles_7day_taper",
+      "free_text_name": "Anima Sola / White 7-Day Candle",
+      "plant_part": "wax",
+      "preparation_form": "vigil_candle",
+      "quantity_text": "1 candle",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_florez_19_anima_sola_candle_2",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "ingredient_order": 2,
+      "plant_id": "plant_baccharis_latifolia",
+      "materia_id": null,
+      "free_text_name": "Chilca",
+      "plant_part": "leaf",
+      "preparation_form": "dried_powdered",
+      "quantity_text": "1 pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_19_anima_sola_candle_3",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "ingredient_order": 3,
+      "plant_id": "plant_minthostachys_mollis",
+      "materia_id": null,
+      "free_text_name": "Pumín (or Yerba Buena diaspora substitute)",
+      "plant_part": "leaf",
+      "preparation_form": "dried",
+      "quantity_text": "1 pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_19_anima_sola_candle_4",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "ingredient_order": 4,
+      "plant_id": "plant_viburnum_lantanoides",
+      "materia_id": null,
+      "free_text_name": "Devil's Shoestring",
+      "plant_part": "root",
+      "preparation_form": "dried",
+      "quantity_text": "1 small pinch",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_florez_19_anima_sola_candle_5",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "ingredient_order": 5,
+      "plant_id": null,
+      "materia_id": "mat_ocean_river_spring_water",
+      "free_text_name": "Glass of fresh cool water",
+      "plant_part": "liquid",
+      "preparation_form": "water",
+      "quantity_text": "1 glass",
+      "ingredient_role": "catalyst"
+    },
+    {
+      "id": "ing_spell_verger_254_iyami_1",
+      "spell_id": "spell_verger_254_iyami",
+      "ingredient_order": 1,
+      "plant_id": "plant_croton_zambesicus",
+      "materia_id": null,
+      "free_text_name": "Ewé Àjé òfòlé (Croton zambesicus)",
+      "plant_part": "leaf",
+      "preparation_form": "calcined_powder",
+      "quantity_text": "1 bundle",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_verger_254_iyami_2",
+      "spell_id": "spell_verger_254_iyami",
+      "ingredient_order": 2,
+      "plant_id": null,
+      "materia_id": "mat_shea_butter_ori",
+      "free_text_name": "Òrí (Shea butter)",
+      "plant_part": "fat",
+      "preparation_form": "butter",
+      "quantity_text": "as needed",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_verger_254_iyami_3",
+      "spell_id": "spell_verger_254_iyami",
+      "ingredient_order": 3,
+      "plant_id": null,
+      "materia_id": "mat_palm_oil_epo_pupa",
+      "free_text_name": "Epo pupa (Red palm oil) & Àdín",
+      "plant_part": "oil",
+      "preparation_form": "oil",
+      "quantity_text": "as needed",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_verger_332_orire_soap_1",
+      "spell_id": "spell_verger_332_orire_soap",
+      "ingredient_order": 1,
+      "plant_id": "plant_petiveria_alliacea",
+      "materia_id": null,
+      "free_text_name": "Ewé Ojúúsájú (Petiveria alliacea)",
+      "plant_part": "leaf",
+      "preparation_form": "pounded",
+      "quantity_text": "1 handful",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_verger_332_orire_soap_2",
+      "spell_id": "spell_verger_332_orire_soap",
+      "ingredient_order": 2,
+      "plant_id": null,
+      "materia_id": "mat_black_soap_ose_dudu",
+      "free_text_name": "Ọṣẹ Dúdú (African Black Soap)",
+      "plant_part": "soap",
+      "preparation_form": "pounded",
+      "quantity_text": "1 portion",
+      "ingredient_role": "carrier"
+    },
+    {
+      "id": "ing_spell_popoola_04_esu_yangi_1",
+      "spell_id": "spell_popoola_04_esu_yangi",
+      "ingredient_order": 1,
+      "plant_id": "plant_kalanchoe_pinnata",
+      "materia_id": null,
+      "free_text_name": "Ewé Abàmodá (Bryophyllum pinnatum)",
+      "plant_part": "leaf",
+      "preparation_form": "mashed_water",
+      "quantity_text": "fresh leaves",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_popoola_04_esu_yangi_2",
+      "spell_id": "spell_popoola_04_esu_yangi",
+      "ingredient_order": 2,
+      "plant_id": null,
+      "materia_id": "mat_sulfur_imi_ojo",
+      "free_text_name": "Imí Ọjọ́ (Sulfur)",
+      "plant_part": "mineral",
+      "preparation_form": "powdered",
+      "quantity_text": "1 portion",
+      "ingredient_role": "catalyst"
+    },
+    {
+      "id": "ing_spell_gov_community_terreiro_demo_1",
+      "spell_id": "spell_gov_community_terreiro_demo",
+      "ingredient_order": 1,
+      "plant_id": "plant_elaeis_guineensis",
+      "materia_id": null,
+      "free_text_name": "Mariwô (Elaeis guineensis)",
+      "plant_part": "frond",
+      "preparation_form": "shredded",
+      "quantity_text": "house protocol",
+      "ingredient_role": "primary_active"
+    },
+    {
+      "id": "ing_spell_gov_restricted_legacy_demo_1",
+      "spell_id": "spell_gov_restricted_legacy_demo",
+      "ingredient_order": 1,
+      "plant_id": "plant_ocimum_basilicum",
+      "materia_id": null,
+      "free_text_name": "Unverified cleansing herbs",
+      "plant_part": "leaf",
+      "preparation_form": "pending_review",
+      "quantity_text": "unverified",
+      "ingredient_role": "primary_active"
+    }
+  ],
+  "spell_steps": [
+    {
+      "id": "step_spell_florez_01_energized_af_1",
+      "spell_id": "spell_florez_01_energized_af",
+      "step_number": 1,
+      "phase_label": "Opening",
+      "instruction": "Offer libation, breathe, and awaken each herb with three breaths and its specific petition."
+    },
+    {
+      "id": "step_spell_florez_01_energized_af_2",
+      "spell_id": "spell_florez_01_energized_af",
+      "step_number": 2,
+      "phase_label": "Infusion",
+      "instruction": "Combine herbs with commercial Agua Florida in a clean glass jar and blow three puffs of tobacco smoke over it."
+    },
+    {
+      "id": "step_spell_florez_01_energized_af_3",
+      "spell_id": "spell_florez_01_energized_af",
+      "step_number": 3,
+      "phase_label": "Maceration",
+      "instruction": "Store in a dark cabinet for 10–14 days, shaking daily with prayer, then strain into bottle."
+    },
+    {
+      "id": "step_spell_florez_06_mother_essence_1",
+      "spell_id": "spell_florez_06_mother_essence",
+      "step_number": 1,
+      "phase_label": "Harvest",
+      "instruction": "Ask plant permission; pick flower using a clean leaf so skin does not touch toxic sap."
+    },
+    {
+      "id": "step_spell_florez_06_mother_essence_2",
+      "spell_id": "spell_florez_06_mother_essence",
+      "step_number": 2,
+      "phase_label": "Infusion",
+      "instruction": "Float on spring water under sun or moon for 3–4 hours, lift out with twig, and preserve 1:1 in labeled dropper bottle."
+    },
+    {
+      "id": "step_spell_florez_19_anima_sola_candle_1",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "step_number": 1,
+      "phase_label": "Permission & Petition",
+      "instruction": "Write a narrative petition in odd repetitions (3/5/7/9) requesting soul retrieval and relief from torment."
+    },
+    {
+      "id": "step_spell_florez_19_anima_sola_candle_2",
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "step_number": 2,
+      "phase_label": "Fixing & Lighting",
+      "instruction": "Load candle lightly with herbs, set beside a tall glass of cool water for the Anima Sola, pray daily, and read wax/soot signs."
+    },
+    {
+      "id": "step_spell_verger_254_iyami_1",
+      "spell_id": "spell_verger_254_iyami",
+      "step_number": 1,
+      "phase_label": "Calcination",
+      "instruction": "Burn Ewé idí, Ewé òkikà, Ewé akika, Ewé àjé òfòlé, igi àsúrin, and seeds to black powder."
+    },
+    {
+      "id": "step_spell_verger_254_iyami_2",
+      "spell_id": "spell_verger_254_iyami",
+      "step_number": 2,
+      "phase_label": "Imprinting & Ofọ̀",
+      "instruction": "Mark Odù Òdí Méjì on the ash/tray, recite the ofọ̀ invoking Àjé òfòlé ('won kò níílè fò lé mi'), mix with oils and rub on body for 7 days."
+    },
+    {
+      "id": "step_spell_verger_332_orire_soap_1",
+      "spell_id": "spell_verger_332_orire_soap",
+      "step_number": 1,
+      "phase_label": "Pounding",
+      "instruction": "Pound the four leaves thoroughly with African black soap."
+    },
+    {
+      "id": "step_spell_verger_332_orire_soap_2",
+      "spell_id": "spell_verger_332_orire_soap",
+      "step_number": 2,
+      "phase_label": "Activation",
+      "instruction": "Recite the Oríre ofọ̀ invoking Ojúúsájú to place good fortune ahead of the bather, then bathe."
+    },
+    {
+      "id": "step_spell_popoola_04_esu_yangi_1",
+      "spell_id": "spell_popoola_04_esu_yangi",
+      "step_number": 1,
+      "phase_label": "Washing",
+      "instruction": "Mash Ewé Abàmodá in cool water and bathe the red laterite Yangi stone."
+    },
+    {
+      "id": "step_spell_popoola_04_esu_yangi_2",
+      "spell_id": "spell_popoola_04_esu_yangi",
+      "step_number": 2,
+      "phase_label": "Imprinting",
+      "instruction": "Imprint Odù Ògúndá Bédé into powdered sulfur, chant the verse, and establish Yangi over the leaves."
+    },
+    {
+      "id": "step_spell_gov_community_terreiro_demo_1",
+      "spell_id": "spell_gov_community_terreiro_demo",
+      "step_number": 1,
+      "phase_label": "Stewardship",
+      "instruction": "Demonstrates row-level isolation for community_limited records."
+    },
+    {
+      "id": "step_spell_gov_restricted_legacy_demo_1",
+      "spell_id": "spell_gov_restricted_legacy_demo",
+      "step_number": 1,
+      "phase_label": "Quarantine",
+      "instruction": "Held in SEALED_RESTRICTED state until contributor signs or records consent."
+    }
+  ],
+  "spell_ailments": [
+    {
+      "spell_id": "spell_florez_01_energized_af",
+      "ailment_id": "ail_mal_aire"
+    },
+    {
+      "spell_id": "spell_florez_01_energized_af",
+      "ailment_id": "ail_mal_ojo"
+    },
+    {
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "ailment_id": "ail_susto_espanto"
+    },
+    {
+      "spell_id": "spell_verger_254_iyami",
+      "ailment_id": "ail_embrujado"
+    }
+  ],
+  "spell_beings": [
+    {
+      "spell_id": "spell_florez_01_energized_af",
+      "being_id": "being_egun_ancestors",
+      "invocation_role": "blessing"
+    },
+    {
+      "spell_id": "spell_florez_06_mother_essence",
+      "being_id": "being_stewards_of_land",
+      "invocation_role": "permission"
+    },
+    {
+      "spell_id": "spell_florez_19_anima_sola_candle",
+      "being_id": "being_anima_sola",
+      "invocation_role": "petitioned"
+    },
+    {
+      "spell_id": "spell_verger_254_iyami",
+      "being_id": "being_iyaami_aje",
+      "invocation_role": "ward_against"
+    },
+    {
+      "spell_id": "spell_verger_254_iyami",
+      "being_id": "being_orunmila_ifa",
+      "invocation_role": "odu_authority"
+    },
+    {
+      "spell_id": "spell_verger_332_orire_soap",
+      "being_id": "being_ori_indwelling_spirit",
+      "invocation_role": "good_fortune"
+    },
+    {
+      "spell_id": "spell_popoola_04_esu_yangi",
+      "being_id": "being_esu_yoruba",
+      "invocation_role": "consecration"
+    },
+    {
+      "spell_id": "spell_gov_community_terreiro_demo",
+      "being_id": "being_ogun_lukumi",
+      "invocation_role": "house_teaching"
+    }
+  ],
+  "rituals": [
+    {
+      "id": "rit_florez_01_libation",
+      "title": "Libation (Offering of Cool Water)",
+      "ritual_category": "libation_opening",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "region_context": "Americas Diaspora",
+      "purpose_summary": "Foundational opening rite cooling the space and honoring Creator, Indwelling Spirit, Crossroads Divinities, Ancestors, and Land Stewards before any spell (Florez, pp. 9–11).",
+      "procedure_summary": "Pour three drops of cool water onto earth or bowl while speaking formal order of salutations.",
+      "timing_correspondences": "Before every ceremony, herbal preparation, or prayer.",
+      "spatial_and_disposal": "Pour water onto living earth or into dedicated ancestor vessel.",
+      "participants_required": "Solo or group.",
+      "safety_and_taboos": null,
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "rit_florez_06_boveda_service",
+      "title": "Creating & Tending the Bóveda (Ancestral Altar & Sunday Service)",
+      "ritual_category": "altar_boveda_service",
+      "tradition_id": "trad_espiritismo",
+      "region_context": "Caribbean & Americas Diaspora",
+      "purpose_summary": "Establishes a clear ancestral altar (white cloth, 7 or 9 clear glasses of water, central copa, white flowers, candle, Agua Florida) and weekly Sunday prayers (Florez, pp. 18–26).",
+      "procedure_summary": "Arrange white-draped table with glasses of cool water, refresh weekly, offer flowers matched to ancestral needs, and recite Sunday elevation prayers.",
+      "timing_correspondences": "Weekly Sunday service; refresh water immediately if cloudy or bubbled.",
+      "spatial_and_disposal": "Clean, elevated space away from bathroom/clutter.",
+      "participants_required": "Solo or household.",
+      "safety_and_taboos": "Never allow water to stagnate or flowers to rot on the bóveda.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "rit_florez_10_space_clearing_5point",
+      "title": "Spiritually Cleaning & Protecting a Space (Two-Phase + 5-Point Seal)",
+      "ritual_category": "space_clearing_protection",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "region_context": "Americas Diaspora",
+      "purpose_summary": "Comprehensive domestic clearing combining banishing wash/smoke (back-to-front) followed by blessing wash (front-to-back) and 5-point Peaceful Home Oil threshold seal (Florez, pp. 78–81).",
+      "procedure_summary": "Physically clean first; banish from rear rooms toward front door with bitter herbs/añil; invite blessings front-to-back with sweet herbs/Agua Florida; seal every doorway/window in a 5-point oil quincunx.",
+      "timing_correspondences": "Moving into new home, after crisis, or seasonally.",
+      "spatial_and_disposal": "Pour dirty banishing mop water outside away from doorway (never down kitchen sink).",
+      "participants_required": "Household.",
+      "safety_and_taboos": "Always follow banishing with blessing so space is not left energetically vacant.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "rit_lukumi_omiero_consecration",
+      "title": "Omiero Consecration & Afro-Cuban Herb Gathering Protocol",
+      "ritual_category": "omiero_herb_consecration",
+      "tradition_id": "trad_lukumi_orisha",
+      "region_context": "Cuba & Diaspora",
+      "purpose_summary": "Consecration of sacred Orisha herbal elixir (21 to 121 herbs anchored by the 5 essential plants) and respectful wild-harvesting etiquette (Quiros-Moran, p. 1; De La Torre, pp. 144–145; Karade, pp. 35–38).",
+      "procedure_summary": "Before cutting any plant, greet Osayín and the Monte, state purpose, pay coins/tobacco/water; crush leaves in cool water while singing to each Orisha ('Ase omo Osain, ewe Aye') to baptize otanes, elekes, and initiates.",
+      "timing_correspondences": "Early morning dew-harvested herbs preferred.",
+      "spatial_and_disposal": "Sacred omiero stored in clean vessels; spent herbs returned to earth/river.",
+      "participants_required": "Initiated Osainista / Santero/a.",
+      "safety_and_taboos": "Initiatory suyeres (songs) remain oath-bound and are intentionally excluded per Non-Documentation Log; observe Orisha taboos (no Anamú or Sasafrás in omiero).",
+      "source_id": "src_afro_cuban_herbalism",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "rit_bahia_osse_shrine_cleansing",
+      "title": "Ossé (Candomblé Herbal Cleansing of Shrines / Assentamentos)",
+      "ritual_category": "omiero_herb_consecration",
+      "tradition_id": "trad_candomble_ketu",
+      "region_context": "Bahia, Brazil",
+      "purpose_summary": "Periodic Candomblé ritual cleansing and renewal of consecrated Orixá shrines (assentamentos) with fresh sacred leaves (folhas) and water, documented at Ilê Axé Ogunjá (Veiga, 2014, pp. 93–94).",
+      "procedure_summary": "Purchase or gather fresh Orixá-specific herbs, wash shrines with herbal water, renew palm oil/honey/offerings, and refresh doorway mariwô.",
+      "timing_correspondences": "Scheduled liturgical cycle before major feasts (e.g., Feijoada de Ogum).",
+      "spatial_and_disposal": "Sacred disposal within terreiro grounds or running water.",
+      "participants_required": "Initiated Babalorixá / Ialorixá & house members.",
+      "safety_and_taboos": "Internal shrine imagery restricted per Non-Documentation Log.",
+      "source_id": "src_veiga_procopio_2014",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "rit_yoruba_oloogun_harvest",
+      "title": "Olóògùn Sacred Botanical Harvesting & Silence Rite",
+      "ritual_category": "harvest_gathering_protocol",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "region_context": "Nigeria (Ibadan, Ilé-Ifẹ̀, Ọ̀yọ́, Ekiti)",
+      "purpose_summary": "Indigenous Yorùbá protocol transforming wild leaves, roots, and bark from ordinary matter into potent sacred medicine under Ọ̀sanyìn (Awolalu, 1979, pp. 73–74, 48–49).",
+      "procedure_summary": "Approach spirit-inhabited tree (Ìrókò, Eégún, Àyán, Ọmọ) or wild herbs, invoke Ọ̀sanyìn, offer broken four-lobed kola nut (obì), tie white calico around trunk, speak ofọ̀, and observe strict silence on the walk home.",
+      "timing_correspondences": "Before sunrise or designated hour.",
+      "spatial_and_disposal": "Never fell an Ìrókò or harvest bark without propitiation.",
+      "participants_required": "Trained Olóògùn / Bàbálósányìn.",
+      "safety_and_taboos": "Breaking ritual silence before reaching the compound neutralizes the harvest's potency.",
+      "source_id": "src_awolalu_1979",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "rit_egbewole_ita_orun",
+      "title": "Ìta Òrun Whistling Oracle Consultation (Ilé-Ifẹ̀ Egbéwolé Òsányìn Lineage)",
+      "ritual_category": "divination_rite",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "region_context": "Ilé-Ifẹ̀, Nigeria",
+      "purpose_summary": "Lineage-specific Òsányìn consultation prior to forest herbal gathering inside the Ilésìn temple via the wooden whistling totem Ìta Òrun — contrasting directly with Brazilian forest-edge tobacco offerings (Cândido, 2024, pp. 35, 106–107).",
+      "procedure_summary": "Consult Òsányìn's whistling oracle inside the Ilésìn temple and pour gin onto the totem's lips; no ikin/ọ̀pẹ̀lẹ̀ Ifá divination tools and NO pipe or tobacco are used.",
+      "timing_correspondences": "Before entering the forest to gather herbs.",
+      "spatial_and_disposal": "Inside temple Ilésìn (NOT at forest edge).",
+      "participants_required": "Initiated Bàbálósányìn (Egbéwolé lineage).",
+      "safety_and_taboos": "TABOOS: Ikin-ifá and ọ̀pẹ̀lẹ̀-ifá are forbidden inside traditional Òsányìn worship (p. 35); NO tobacco/pipe offered in Ilé-Ifẹ̀ (p. 106).",
+      "source_id": "src_candido_osanyin_2024",
+      "access_policy_id": "pol_public_ref_no_ai"
+    }
+  ],
+  "ritual_phases": [
+    {
+      "id": "rph_rit_florez_01_libation_1",
+      "ritual_id": "rit_florez_01_libation",
+      "phase_order": 1,
+      "phase_name": "Cooling the Ground",
+      "description": "Pour three drops of cool water calling peace to the road, house, and head."
+    },
+    {
+      "id": "rph_rit_florez_01_libation_2",
+      "ritual_id": "rit_florez_01_libation",
+      "phase_order": 2,
+      "phase_name": "Order of Salutations",
+      "description": "Honor Creator, Orí/Indwelling Spirit, Crossroads Divinities, Egún/Ancestors, Spirit Guides, and Stewards of the Land."
+    },
+    {
+      "id": "rph_rit_florez_06_boveda_service_1",
+      "ritual_id": "rit_florez_06_boveda_service",
+      "phase_order": 1,
+      "phase_name": "Construction",
+      "description": "Cover table with clean white cloth; set central chalice/copa surrounded by 6 or 8 clear water glasses, white candle, and flowers."
+    },
+    {
+      "id": "rph_rit_florez_06_boveda_service_2",
+      "ritual_id": "rit_florez_06_boveda_service",
+      "phase_order": 2,
+      "phase_name": "Sunday Service",
+      "description": "Refresh water, mist with Agua Florida, light white candle, and recite opening prayers elevating named and unknown ancestors."
+    },
+    {
+      "id": "rph_rit_florez_10_space_clearing_5point_1",
+      "ritual_id": "rit_florez_10_space_clearing_5point",
+      "phase_order": 1,
+      "phase_name": "Phase 1: Physical & Banishing Wash",
+      "description": "Scrub physically, then mop back-to-front with bitter/clearing herbs and añil; dump runoff outside away from home."
+    },
+    {
+      "id": "rph_rit_florez_10_space_clearing_5point_2",
+      "ritual_id": "rit_florez_10_space_clearing_5point",
+      "phase_order": 2,
+      "phase_name": "Phase 2: Blessing & 5-Point Seal",
+      "description": "Mop front-to-back with sweetening water/Agua Florida; anoint all doors/windows in a 5-point quincunx with Peaceful Home Oil and cascarilla."
+    },
+    {
+      "id": "rph_rit_lukumi_omiero_consecration_1",
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "phase_order": 1,
+      "phase_name": "Forest Permission (El Monte)",
+      "description": "Salute Osayín, ask the plant's permission ('every plant is alive with personality and ashé' — De La Torre p. 144), and leave coins/payment."
+    },
+    {
+      "id": "rph_rit_lukumi_omiero_consecration_2",
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "phase_order": 2,
+      "phase_name": "Leaf Ripping & Singing",
+      "description": "Tear fresh leaves into cool water while singing to Osayín and each Orisha; add honey, cascarilla, corojo, and sacred waters."
+    },
+    {
+      "id": "rph_rit_bahia_osse_shrine_cleansing_1",
+      "ritual_id": "rit_bahia_osse_shrine_cleansing",
+      "phase_order": 1,
+      "phase_name": "Herb Acquisition",
+      "description": "Select fresh leaves belonging to each house Orixá."
+    },
+    {
+      "id": "rph_rit_bahia_osse_shrine_cleansing_2",
+      "ritual_id": "rit_bahia_osse_shrine_cleansing",
+      "phase_order": 2,
+      "phase_name": "Shrine Washing & Renewal",
+      "description": "Cleanse stones/vessels with herbal infusions and hang fresh shredded mariwô over doors."
+    },
+    {
+      "id": "rph_rit_yoruba_oloogun_harvest_1",
+      "ritual_id": "rit_yoruba_oloogun_harvest",
+      "phase_order": 1,
+      "phase_name": "Invocation & Payment",
+      "description": "Invoke Ọ̀sanyìn, break kola nut, tie white calico cloth around sacred tree."
+    },
+    {
+      "id": "rph_rit_yoruba_oloogun_harvest_2",
+      "ritual_id": "rit_yoruba_oloogun_harvest",
+      "phase_order": 2,
+      "phase_name": "Harvest & Return in Silence",
+      "description": "Utter incantations while gathering; walk home observing total silence."
+    },
+    {
+      "id": "rph_rit_egbewole_ita_orun_1",
+      "ritual_id": "rit_egbewole_ita_orun",
+      "phase_order": 1,
+      "phase_name": "Temple Consultation",
+      "description": "Consult the living Ìta Òrun whistling oracle inside Ilésìn before departing for the forest."
+    },
+    {
+      "id": "rph_rit_egbewole_ita_orun_2",
+      "ritual_id": "rit_egbewole_ita_orun",
+      "phase_order": 2,
+      "phase_name": "Libation",
+      "description": "Pour gin onto the totem's lips (or herbal gin wash) — never tobacco or pipe."
+    }
+  ],
+  "ritual_correspondences": [
+    {
+      "id": "rcor_rit_florez_01_libation_1",
+      "ritual_id": "rit_florez_01_libation",
+      "correspondence_type": "number",
+      "key_label": "3 drops",
+      "meaning_and_rule": "Threefold cooling libation opening ritual speech."
+    },
+    {
+      "id": "rcor_rit_florez_06_boveda_service_1",
+      "ritual_id": "rit_florez_06_boveda_service",
+      "correspondence_type": "altar_flower",
+      "key_label": "Marigold / Cempasúchil",
+      "meaning_and_rule": "Illuminates ancestral pathway to the bóveda (Florez, p. 26)."
+    },
+    {
+      "id": "rcor_rit_florez_06_boveda_service_2",
+      "ritual_id": "rit_florez_06_boveda_service",
+      "correspondence_type": "altar_flower",
+      "key_label": "White Rose / Lily / Sunflower",
+      "meaning_and_rule": "Peace, purity, solar clarity, and spiritual elevation (Florez, pp. 25–26)."
+    },
+    {
+      "id": "rcor_rit_florez_06_boveda_service_3",
+      "ritual_id": "rit_florez_06_boveda_service",
+      "correspondence_type": "number",
+      "key_label": "7 or 9 glasses",
+      "meaning_and_rule": "Traditional Espiritismo bóveda geometry."
+    },
+    {
+      "id": "rcor_rit_florez_10_space_clearing_5point_1",
+      "ritual_id": "rit_florez_10_space_clearing_5point",
+      "correspondence_type": "direction",
+      "key_label": "Back-to-Front vs Front-to-Back",
+      "meaning_and_rule": "Back-to-front expels negativity out the doorway; front-to-back draws peace and prosperity inward."
+    },
+    {
+      "id": "rcor_rit_florez_10_space_clearing_5point_2",
+      "ritual_id": "rit_florez_10_space_clearing_5point",
+      "correspondence_type": "number",
+      "key_label": "5-point quincunx seal",
+      "meaning_and_rule": "Four corners plus center of each door/window frame."
+    },
+    {
+      "id": "rcor_rit_lukumi_omiero_consecration_1",
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "correspondence_type": "odu_ifa",
+      "key_label": "Five Essential Omiero Plants",
+      "meaning_and_rule": "Prodigiosa, Bledo Blanco, Verdolaga, Grama, Tostón — Peonía substitutes for any of the five (Quiros-Moran, p. 163)."
+    },
+    {
+      "id": "rcor_rit_yoruba_oloogun_harvest_1",
+      "ritual_id": "rit_yoruba_oloogun_harvest",
+      "correspondence_type": "offering",
+      "key_label": "Broken Obì & White Calico",
+      "meaning_and_rule": "Signals reverence to tree spirit and Ọ̀sanyìn (Awolalu, p. 74)."
+    },
+    {
+      "id": "rcor_rit_egbewole_ita_orun_1",
+      "ritual_id": "rit_egbewole_ita_orun",
+      "correspondence_type": "offering",
+      "key_label": "Gin (NO Tobacco)",
+      "meaning_and_rule": "Distinguishes Nigerian Egbéwolé Òsányìn liturgy from Brazilian Candomblé/Guarani tobacco offerings (Cândido, p. 106)."
+    }
+  ],
+  "ritual_beings": [
+    {
+      "ritual_id": "rit_florez_01_libation",
+      "being_id": "being_creator_womb_of_light",
+      "role_in_ritual": "first_honored"
+    },
+    {
+      "ritual_id": "rit_florez_01_libation",
+      "being_id": "being_ori_indwelling_spirit",
+      "role_in_ritual": "honored"
+    },
+    {
+      "ritual_id": "rit_florez_01_libation",
+      "being_id": "being_egun_ancestors",
+      "role_in_ritual": "honored"
+    },
+    {
+      "ritual_id": "rit_florez_01_libation",
+      "being_id": "being_stewards_of_land",
+      "role_in_ritual": "honored"
+    },
+    {
+      "ritual_id": "rit_florez_06_boveda_service",
+      "being_id": "being_egun_ancestors",
+      "role_in_ritual": "central_veneration"
+    },
+    {
+      "ritual_id": "rit_florez_06_boveda_service",
+      "being_id": "being_creator_womb_of_light",
+      "role_in_ritual": "opening"
+    },
+    {
+      "ritual_id": "rit_florez_10_space_clearing_5point",
+      "being_id": "being_egun_ancestors",
+      "role_in_ritual": "household_guardians"
+    },
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "being_id": "being_osayin_orisha",
+      "role_in_ritual": "presiding_owner"
+    },
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "being_id": "being_obatala_lukumi",
+      "role_in_ritual": "omiero_base"
+    },
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "being_id": "being_elegba_lukumi",
+      "role_in_ritual": "first_saluted"
+    },
+    {
+      "ritual_id": "rit_bahia_osse_shrine_cleansing",
+      "being_id": "being_ogun_lukumi",
+      "role_in_ritual": "shrine_renewed"
+    },
+    {
+      "ritual_id": "rit_bahia_osse_shrine_cleansing",
+      "being_id": "being_exu_candomble_ketu",
+      "role_in_ritual": "first_appeased"
+    },
+    {
+      "ritual_id": "rit_yoruba_oloogun_harvest",
+      "being_id": "being_osayin_orisha",
+      "role_in_ritual": "lord_of_medicine"
+    },
+    {
+      "ritual_id": "rit_egbewole_ita_orun",
+      "being_id": "being_osayin_orisha",
+      "role_in_ritual": "oracle_and_host"
+    }
+  ],
+  "ritual_plants": [
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "plant_id": "plant_kalanchoe_pinnata",
+      "role_in_ritual": "essential_base"
+    },
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "plant_id": "plant_amaranthus_hybridus",
+      "role_in_ritual": "essential_base"
+    },
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "plant_id": "plant_portulaca_oleracea",
+      "role_in_ritual": "essential_base"
+    },
+    {
+      "ritual_id": "rit_lukumi_omiero_consecration",
+      "plant_id": "plant_abrus_precatorius",
+      "role_in_ritual": "universal_substitute"
+    },
+    {
+      "ritual_id": "rit_bahia_osse_shrine_cleansing",
+      "plant_id": "plant_elaeis_guineensis",
+      "role_in_ritual": "mariwo_doorway_shield"
+    },
+    {
+      "ritual_id": "rit_yoruba_oloogun_harvest",
+      "plant_id": "plant_milicia_excelsa",
+      "role_in_ritual": "sacred_tree"
+    },
+    {
+      "ritual_id": "rit_yoruba_oloogun_harvest",
+      "plant_id": "plant_cola_acuminata",
+      "role_in_ritual": "harvest_offering"
+    }
+  ],
+  "ritual_spells": [],
+  "spell_prayers_and_incantations": [
+    {
+      "id": "pray_spell_florez_01_energized_af_1",
+      "spell_id": "spell_florez_01_energized_af",
+      "title": "Basil Activation Prayer",
+      "genre": "plant_activation_petition",
+      "original_language": "eng",
+      "original_text": "Spirit of Basil, cool our heads, clear our paths, and bring peace and prosperity into this water.",
+      "translation_en": null,
+      "do_not_translate": 0,
+      "phonetic_wordplay_notes": null,
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "pray_spell_verger_254_iyami_1",
+      "spell_id": "spell_verger_254_iyami",
+      "title": "Ofọ̀ of Ìdáàbòbò Lọ́wọ́ Ìyàmi (Verger #254)",
+      "genre": "ofo_incantation",
+      "original_language": "yor",
+      "original_text": "Àjé òfòlé l'ó ní won kò níílè fò lé mi.",
+      "translation_en": "Àjé òfòlé says that they [witches] will not be able to perch upon me.",
+      "do_not_translate": 0,
+      "phonetic_wordplay_notes": "Verbo atuante wordplay: 'àjẹ́ ò fò lé' literally embeds 'witch cannot fly/perch on' into the plant name!",
+      "source_id": "src_verger_ewe",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "pray_spell_verger_332_orire_soap_1",
+      "spell_id": "spell_verger_332_orire_soap",
+      "title": "Oríre Ofọ̀ (Verger #332)",
+      "genre": "ofo_incantation",
+      "original_language": "yor",
+      "original_text": "Asáwáwá sa rere wá / Ojúúsájú mú rere se isajú mi / Ire gbogbo ní t'òmini / Oríjin ó ní kí e fi rere jin mi.",
+      "translation_en": "Asáwáwá, gather good fortune here / Ojúúsájú, favor me with good fortune ahead / All blessings belong to Òmini / Oríjin says grant me good fortune.",
+      "do_not_translate": 0,
+      "phonetic_wordplay_notes": "Verbo atuante: 'ojú-ìṣáájú' puns directly on 'ṣe ìṣáájú mi' (go ahead / favor me)!",
+      "source_id": "src_verger_ewe",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "pray_spell_popoola_04_esu_yangi_1",
+      "spell_id": "spell_popoola_04_esu_yangi",
+      "title": "Ògúndá Bédé Verse for Èṣù Yangi (Popoola #4)",
+      "genre": "ofo_incantation",
+      "original_language": "yor",
+      "original_text": "Èsù Òdàrà kiri ká origun mérin ayé yii / Àbá ti àbàmodá bá dá ni Òrìsà n gbà.",
+      "translation_en": "Èṣù Òdàrà, move around the four corners of this earth / It is the proposal of Abàmodá that the Òrìṣà accepts.",
+      "do_not_translate": 0,
+      "phonetic_wordplay_notes": "Classic wordplay: 'àbá' (proposal) embedded in 'Abà-modá' guarantees divine acceptance.",
+      "source_id": "src_popoola_101_medicinas",
+      "access_policy_id": "pol_public_ref_no_ai"
+    }
+  ]
+}

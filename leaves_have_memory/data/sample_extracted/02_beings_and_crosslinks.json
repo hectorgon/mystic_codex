@@ -1,0 +1,646 @@
+{
+  "_bundle_meta": {
+    "bundle": "02_beings_and_crosslinks",
+    "scope": "public_fair_use_sample"
+  },
+  "beings": [
+    {
+      "id": "being_creator_womb_of_light",
+      "canonical_name": "Creator (Great Womb of Light / Olódùmarè)",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "being_category": "supreme_creator",
+      "domains_and_attributes": "Supreme creative source invoked first in libation, bóveda prayers, and all magical workings.",
+      "offerings_summary": "Cool water (libation), white light/candles, gratitude.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_ori_indwelling_spirit",
+      "canonical_name": "Indwelling Spirit / Orí",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "being_category": "indwelling_destiny_ori",
+      "domains_and_attributes": "Personal indwelling divinity, seat of destiny, head/consciousness; honored in libation, self-care, and crown cleansings.",
+      "offerings_summary": "Cool water, white flowers, restful care, rogación/head blessings.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_egun_ancestors",
+      "canonical_name": "Transcendent Ancestors / Egún",
+      "tradition_id": "trad_espiritismo",
+      "being_category": "ancestor_egun",
+      "domains_and_attributes": "Elevated blood, cultural, and spiritual ancestors venerated at the bóveda and in libation before any working.",
+      "offerings_summary": "Fresh water in 7 or 9 clear glasses, white flowers (marigolds, lilies, roses), white candle, coffee, food, prayers, Agua Florida.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_anima_sola",
+      "canonical_name": "Anima Sola (Lonely Soul)",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "being_category": "folk_saint_spirit",
+      "domains_and_attributes": "Suffering soul in purgatorial flames invoked in Ecuadorian-inspired curanderismo for deep PTSD, soul loss, and liberation from torment (Florez, pp. 166–170).",
+      "colors_and_numbers": "White / red-and-black imagery; candle lamp.",
+      "offerings_summary": "Cool water, prayers for elevation and relief, specific Andean/diasporic herbal candle dressing.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_stewards_of_land",
+      "canonical_name": "Stewards of the Land & Spirits of the River",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "being_category": "elemental_land_spirit",
+      "domains_and_attributes": "Indigenous territorial spirits, guardians of forests, rivers, crossroads, and harvest grounds approached with permission before gathering herbs or disposing of baths.",
+      "offerings_summary": "Libation of water, tobacco, pennies/coins, honey, respectful consent prayers.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_esu_yoruba",
+      "canonical_name": "Èṣù (Yorùbá Òrìṣà)",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "being_category": "orisha",
+      "domains_and_attributes": "Divine messenger, guardian of crossroads and language, primordial Yangi (red laterite stone), Bará (body vitality/heat/hunger), fertility, multiplicity, mediator between humans and Òrìṣà.",
+      "colors_and_numbers": "Red and black; 3, 21.",
+      "offerings_summary": "Palm oil (epò pupa), gin/rum (ọtí), kola nut (obì), alligator pepper (ataare), cold water, rooster.",
+      "iconography_notes": "Yangi laterite stone, ogó (phallic wooden staff), cowrie shells, pointed cap/knife motif; explicitly NOT the Christian Devil.",
+      "historical_notes": "Missionary dictionaries (Crowther 1852, Bouche 1885) wrongly equated Èṣù with Satan; Veiga (2020) documents decolonization of his image.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_elegba_lukumi",
+      "canonical_name": "Elegba / Elegguá (Lukumí)",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Owner of crossroads, doors, destiny, communication, first and last saluted in every Lukumí ceremony and omiero.",
+      "colors_and_numbers": "Red and black (and white); 3, 21.",
+      "sacred_days": "Monday.",
+      "offerings_summary": "Smoked fish (ejá), jutía, toasted corn, rum, cigars, candy, palm oil (corojo), guayaba.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_exu_candomble_ketu",
+      "canonical_name": "Exu (Candomblé Ketu / Nagô)",
+      "tradition_id": "trad_candomble_ketu",
+      "being_category": "orisha",
+      "domains_and_attributes": "Orixá of movement, communication, body (Bará), fertility, and ritual mediation; appeased in internal Padê ceremony before public xirê.",
+      "colors_and_numbers": "Red and black; 21 qualities (Alaketu, Lonan, Jelu, Jigidi, etc.).",
+      "sacred_days": "Monday.",
+      "historical_notes": "Founding Ketu houses historically initiated children of Exu into Ogun; contemporary Africanized houses (Pilão de Prata, Terreiro do Cobre, Opô Aganju) initiate directly into Exu (Veiga, 2020).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_exu_umbanda",
+      "canonical_name": "Exu & Pombagira (Umbanda / Quimbanda)",
+      "tradition_id": "trad_umbanda",
+      "being_category": "folk_saint_spirit",
+      "domains_and_attributes": "Line of street/crossroads guardians ('catiços'), protectors of boundaries, discharge of heavy negativity, paired with feminine counterpart Pombagira.",
+      "colors_and_numbers": "Red and black; 7.",
+      "sacred_days": "Monday.",
+      "iconography_notes": "Trident imagery, crossroads shrines (assentamentos), named entities such as Sete Facadas, Mulambinho, Vira (Veiga, 2020).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_mavambo_angola",
+      "canonical_name": "Mavambo / Aluvaiá (Candomblé Angola)",
+      "tradition_id": "trad_candomble_angola",
+      "being_category": "nkisi_mpungo",
+      "domains_and_attributes": "Bantu/Angola-nation Nkisi of crossroads, passage, and protection; historically photographed by Verger via iaô Sofia de Mavambo (Tumba Junsara, Tata Ciríaco).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_papa_legba_vodou",
+      "canonical_name": "Papa Legba (Haitian Vodou)",
+      "tradition_id": "trad_haitian_vodou",
+      "being_category": "lwa",
+      "domains_and_attributes": "Lwa of the crossroads, barrier (baryè), sun, speech, and intermediary opening the gate between living humans and the Lwa.",
+      "sacred_days": "Monday.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_sango_yoruba",
+      "canonical_name": "Ṣàngó (Yorùbá / Lukumí / Candomblé)",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "being_category": "orisha",
+      "domains_and_attributes": "Òrìṣà of thunder, lightning, fire, justice, royal sovereignty, virility, music (batá), and decisive protection against witches/Ajogún.",
+      "colors_and_numbers": "Red and white; 4, 6, 12.",
+      "sacred_days": "Friday / Ọjọ́ Jàkúta.",
+      "offerings_summary": "Okra (amala & ewédú), red palm oil, bitter kola (orógbó), bananas, apples, red wine.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_obatala_lukumi",
+      "canonical_name": "Obatalá / Ọbàtálá",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Elder Orisha of white cloth, peace, ethical clarity, sculpting human heads/bodies, cool cooling waters (ewé èrò), purity, and wisdom.",
+      "colors_and_numbers": "White; 8.",
+      "sacred_days": "Sunday / Thursday.",
+      "offerings_summary": "Cascarilla (efun), cocoa butter (ori), white flowers, cotton, rice, yam, cool water.",
+      "taboos_summary": "Alcohol, salt, palm oil (corojo), Anamú (Petiveria alliacea) taboo for children of Obatalá.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_oshun_lukumi",
+      "canonical_name": "Oshún / Ọ̀ṣun",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Orisha of sweet rivers, fertility, honey, love, prosperity, healing, diplomacy, beauty, and childbirth.",
+      "colors_and_numbers": "Yellow / gold; 5.",
+      "sacred_days": "Saturday.",
+      "offerings_summary": "Honey, cinnamon, sunflowers, oranges, pumpkin (calabaza), sweet waters.",
+      "taboos_summary": "Watercress (Berro) taboo for Oshún Ololodi; Carey (Krugiodendron ferreum) infuriates Oshún; Yerba Mora taboo for children of Oshún (Quiros-Moran, pp. 46, 64, 207).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_yemaya_lukumi",
+      "canonical_name": "Yemayá / Yemoja",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Orisha of the ocean, maternal protection, birth, abundance, cleansing depths, and guardianship of homes.",
+      "colors_and_numbers": "Blue and white; 7.",
+      "sacred_days": "Saturday.",
+      "offerings_summary": "Molasses (melao), watermelon, ocean water, blue/white flowers.",
+      "taboos_summary": "Anamú taboo for children of Yemayá; Limo de Mar infuriates Yemayá (Quiros-Moran, pp. 20, 125).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_ogun_lukumi",
+      "canonical_name": "Ogún / Ògún",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Orisha of iron, metallurgy, clearing forest paths, labor, warfare, surgery, technology, and oath-keeping.",
+      "colors_and_numbers": "Green and black; 3, 7.",
+      "sacred_days": "Tuesday.",
+      "taboos_summary": "Ginger fruit (Genjibre) infuriates Ogún (Quiros-Moran, p. 97).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_oya_lukumi",
+      "canonical_name": "Oyá / Oya",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Orisha of windstorms, tornadoes, lightning, marketplace, transformation, and gateway to the cemetery/ancestors.",
+      "colors_and_numbers": "Maroon / nine colors; 9.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_babalu_aye_lukumi",
+      "canonical_name": "Babalú Ayé / Ọbalúayé / Sọ̀npọ̀nná",
+      "tradition_id": "trad_lukumi_orisha",
+      "being_category": "orisha",
+      "domains_and_attributes": "Orisha of earth, infectious disease, skin afflictions, healing, and compassionate care for the marginalized.",
+      "colors_and_numbers": "Purple, burlap, brown, white; 17.",
+      "sacred_days": "Wednesday.",
+      "taboos_summary": "Sesame (Ajonjolí / Sesamum indicum) is taboo in houses of Babalú Ayé (Quiros-Moran, p. 12).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_osayin_orisha",
+      "canonical_name": "Ọ̀sanyìn / Osayín / Ossain",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "being_category": "orisha",
+      "domains_and_attributes": "Supreme Òrìṣà of leaves (ewé), wild forests, herbal medicine, and the spiritual power activating every botanical rite ('Kò sí ewé, kò sí Òrìṣà' — Without leaves, there is no Orisha).",
+      "offerings_summary": "Coins/payment at harvest, tobacco, rum, cool water, respectful greetings.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_orunmila_ifa",
+      "canonical_name": "Ọ̀rúnmìlà / Orula",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "being_category": "orisha",
+      "domains_and_attributes": "Òrìṣà of wisdom, divination (Ifá / 256 Odù), destiny, and medicinal prescriptions (àkọ́ṣẹ̀).",
+      "colors_and_numbers": "Green and yellow; 16.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_iyaami_aje",
+      "canonical_name": "Ìyáàmì (Àjẹ́ / Our Mothers)",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "being_category": "mothers_iyaami",
+      "domains_and_attributes": "Formidable nocturnal maternal powers associated with birds, spiritual sanction, and existential balance; specifically referenced in Ewe Ajeobale ('Ìyáàmì cannot perch on this') in the Ṣàngó leaf note.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_ajogun",
+      "canonical_name": "Ajogún (Adverse Spiritual Forces)",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "being_category": "adverse_force_ajogun",
+      "domains_and_attributes": "Eight or more belligerent spiritual forces opposing human flourishing (Ikú death, Àrùn disease, Òfò loss, Ẹ̀gbà paralysis, Ọ̀ràn trouble, Ẹ̀pè curse, Ẹ̀wọ̀n imprisonment, Ẹ̀ṣẹ̀ affliction); warded with Ewe Ajeobale and Epo Ọbọ.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_nkisi_nganga",
+      "canonical_name": "Nkisi / Mpungo / Nganga",
+      "tradition_id": "trad_palo_monte",
+      "being_category": "nkisi_mpungo",
+      "domains_and_attributes": "Consecrated Kongo-derived spiritual powers and vessels housed in Palo Monte cauldrons (nganga), utilizing fierce forest woods (palos) and roots.",
+      "taboos_summary": "Ajonjolí (Sesamum indicum) is taboo for Nkisi (Quiros-Moran, p. 12).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_jaxy_jatere_guarani",
+      "canonical_name": "Jaxy Jaterê (Guarani Mbyá Forest Guardian)",
+      "tradition_id": "trad_guarani_mbya",
+      "being_category": "elemental_land_spirit",
+      "domains_and_attributes": "Living Guarani Mbyá two-legged protector of forest biodiversity; wears a magical seed necklace or staff and smokes sacred tobacco (pety) in a petyngua pipe (Olívio Jekupé in Cândido, 2024).",
+      "offerings_summary": "Sacred tobacco (pety/petyngua), fermented corn drink (kaguyjy), spring honey.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "being_saci_perere_folklore",
+      "canonical_name": "Saci-Pererê (Afro-Indigenous-Luso Brazilian Composite)",
+      "tradition_id": "trad_umbanda",
+      "being_category": "elemental_land_spirit",
+      "domains_and_attributes": "Brazilian syncretic folkloric composite codified by Monteiro Lobato (1918/1921) merging Guarani Jaxy Jaterê, African one-legged forest protector motifs, and Portuguese Trasgo red cap; explicitly refuted as synonymous with Òsányìn by Egbéwolé lineage (Cândido, 2024).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    }
+  ],
+  "being_names_and_paths": [
+    {
+      "id": "bnp_esu_yangi",
+      "being_id": "being_esu_yoruba",
+      "name_or_path": "Yangi",
+      "entry_kind": "praise_epithet",
+      "language_iso639_3": "yor",
+      "description": "Primordial red laterite stone embodiment of Èṣù (Veiga, 2020).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_esu_bara",
+      "being_id": "being_esu_yoruba",
+      "name_or_path": "Bará",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "yor",
+      "description": "The Èṣù of the living body governing warmth, cold, hunger, and movement.",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_exu_alaketu",
+      "being_id": "being_exu_candomble_ketu",
+      "name_or_path": "Exu Alaketu",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "yor",
+      "description": "One of the 21 Ketu qualities of Exu listed by Verger / Veiga (2020).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_exu_lonan",
+      "being_id": "being_exu_candomble_ketu",
+      "name_or_path": "Exu Lonan",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "yor",
+      "description": "Exu guardian of roads/paths (l'ọ̀nà).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_exu_jelu",
+      "being_id": "being_exu_candomble_ketu",
+      "name_or_path": "Exu Jelu",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "yor",
+      "description": "African quality of Exu documented in Bahia.",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_exu_jigidi",
+      "being_id": "being_exu_candomble_ketu",
+      "name_or_path": "Exu Jigidi",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "yor",
+      "description": "African quality of Exu documented in Bahia.",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_umbanda_sete",
+      "being_id": "being_exu_umbanda",
+      "name_or_path": "Exu Sete Facadas",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "por",
+      "description": "Umbanda crossroads entity documented in Bahia (Veiga, 2020).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_umbanda_pombagira",
+      "being_id": "being_exu_umbanda",
+      "name_or_path": "Pombagira",
+      "entry_kind": "pombagira_counterpart",
+      "language_iso639_3": "por",
+      "description": "Feminine counterpart paired with Exu in Umbanda/Quimbanda shrines (assentamentos).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "bnp_oshun_ololodi",
+      "being_id": "being_oshun_lukumi",
+      "name_or_path": "Oshún Ololodi",
+      "entry_kind": "path_camino_quality",
+      "language_iso639_3": "spa",
+      "description": "Path of Oshún for whom watercress (Berro) is strictly taboo (Quiros-Moran, p. 46).",
+      "source_id": "src_afro_cuban_herbalism"
+    },
+    {
+      "id": "bnp_sango_shango",
+      "being_id": "being_sango_yoruba",
+      "name_or_path": "Shangó / Xangô",
+      "entry_kind": "orthographic_variant",
+      "language_iso639_3": "spa",
+      "description": "Afro-Cuban (Shangó) and Afro-Brazilian (Xangô) spellings.",
+      "source_id": "src_afro_cuban_herbalism"
+    }
+  ],
+  "being_tradition_crosslinks": [
+    {
+      "id": "xlink_esu_elegba",
+      "being_id_a": "being_esu_yoruba",
+      "being_id_b": "being_elegba_lukumi",
+      "relationship_type": "transatlantic_correlate",
+      "explanation": "Lukumí Elegba descends directly from Yorùbá Èṣù–Ẹlẹ́gbára while developing distinct Afro-Cuban liturgy, paths, and Caribbean botanical correspondences.",
+      "source_id": "src_afro_cuban_herbalism"
+    },
+    {
+      "id": "xlink_esu_exu_ketu",
+      "being_id_a": "being_esu_yoruba",
+      "being_id_b": "being_exu_candomble_ketu",
+      "relationship_type": "transatlantic_correlate",
+      "explanation": "Candomblé Ketu Exu preserves Yorùbá concepts (Yangi, Bará, Padê) alongside Bahian historical dynamics around initiation and re-Africanization (Veiga, 2020).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "xlink_exu_ketu_umbanda",
+      "being_id_a": "being_exu_candomble_ketu",
+      "being_id_b": "being_exu_umbanda",
+      "relationship_type": "syncretic_association",
+      "explanation": "Distinct religious categories: Ketu Orixá Exu vs Umbanda street-spirit entities ('catiços' paired with Pombagira); must not be collapsed (Veiga, 2020).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "xlink_exu_ketu_mavambo",
+      "being_id_a": "being_exu_candomble_ketu",
+      "being_id_b": "being_mavambo_angola",
+      "relationship_type": "transatlantic_correlate",
+      "explanation": "Angola-nation Nkisi Mavambo plays a parallel crossroads/messenger role to Ketu Exu; Veiga (2020) notes Verger's famous 1940s Exu portrait was actually iaô Sofia de Mavambo of Tumba Junsara.",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "xlink_esu_legba",
+      "being_id_a": "being_esu_yoruba",
+      "being_id_b": "being_papa_legba_vodou",
+      "relationship_type": "transatlantic_correlate",
+      "explanation": "Parallel West African / Caribbean crossroads guardian traditions (Yorùbá Èṣù and Fon/Haitian Legba); distinct cosmologies and ritual languages.",
+      "source_id": "src_architecture_charter"
+    },
+    {
+      "id": "xlink_exu_ogun_kinship",
+      "being_id_a": "being_exu_candomble_ketu",
+      "being_id_b": "being_ogun_lukumi",
+      "relationship_type": "mythic_kinship",
+      "explanation": "Mythic brothers and ritual companions; founding Ketu houses historically initiated children of Exu into Ogun (Veiga, 2020).",
+      "source_id": "src_exu_veiga_2020"
+    },
+    {
+      "id": "xlink_osanyin_jaxy_contested",
+      "being_id_a": "being_osayin_orisha",
+      "being_id_b": "being_jaxy_jatere_guarani",
+      "relationship_type": "syncretic_association",
+      "explanation": "In Brazil, Candomblé leaf-gathering offerings of tobacco (fumo de corda), cachaça, and honey trace to Guarani Jaxy Jaterê syncretism rather than Ilé-Ifẹ̀ Egbéwolé Òsányìn liturgy, which uses gin and prohibits tobacco (Cândido, 2024, pp. 93–109).",
+      "source_id": "src_candido_osanyin_2024"
+    },
+    {
+      "id": "xlink_osanyin_saci_contested",
+      "being_id_a": "being_osayin_orisha",
+      "being_id_b": "being_saci_perere_folklore",
+      "relationship_type": "contested_colonial_imposition",
+      "explanation": "Egbéwolé lineage elder Olúwo Àsápèòlá and author Marcelo Cândido explicitly refute equating Òsányìn with Brazilian folkloric Saci-Pererê (Cândido, 2024).",
+      "source_id": "src_candido_osanyin_2024"
+    }
+  ],
+  "ailments_and_conditions": [
+    {
+      "id": "ail_susto_espanto",
+      "name": "Susto / Espanto (Soul Loss / Fright)",
+      "alternate_names_json": [
+        "Susto",
+        "Espanto",
+        "Soul Loss",
+        "PTSD"
+      ],
+      "nosology_domain": "cultural_folk_ailment",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "symptoms_and_etiology": "Shock, sudden terror, or trauma causing partial detachment of the soul/vital spirit, manifesting as insomnia, lethargy, nightmares, dissociation, or PTSD (Florez, pp. 70, 166–170).",
+      "traditional_interventions": "Agua Florida cleansings, Curandera's Restoration & Peace Water, Anima Sola soul-retrieval candle working, evergreen/smoke limpias.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ail_mal_ojo",
+      "name": "Mal Ojo / Envidia (Evil Eye / Malicious Envy)",
+      "alternate_names_json": [
+        "Mal de Ojo",
+        "Envidia",
+        "Evil Eye"
+      ],
+      "nosology_domain": "cultural_folk_ailment",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "symptoms_and_etiology": "Energetic harm projected consciously or unconsciously through intense envy, admiration, or gaze, causing sudden headaches, misfortune, irritability, or child distress (Florez, p. 70).",
+      "traditional_interventions": "Rue (Ruta graveolens) & Basil cleansings, Crossroads 13-Herb Bath, Double Action Reversing Candle, Tapa la Boca.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ail_bilis",
+      "name": "Bilis (Rage / Bitter Bile Imbalance)",
+      "alternate_names_json": [
+        "Bilis",
+        "Coraje"
+      ],
+      "nosology_domain": "cultural_folk_ailment",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "symptoms_and_etiology": "Digestive, nervous, and emotional sickness triggered by suppressed or explosive anger, resentment, or injustice (Florez, p. 71).",
+      "traditional_interventions": "Cooling herbal washes (Prodigiosa, Chamomile, Frescura), Peaceful Home Oil, bitter digestive cleansers.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ail_mal_aire",
+      "name": "Mal Aire / Mal Viento (Bad Air / Unwholesome Wind)",
+      "alternate_names_json": [
+        "Mal Aire",
+        "Mal Viento",
+        "Aire"
+      ],
+      "nosology_domain": "cultural_folk_ailment",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "symptoms_and_etiology": "Sudden chills, aches, facial tension, or heaviness contracted from stagnant winds, crossroads, cemeteries, or discordant environments (Florez, p. 71).",
+      "traditional_interventions": "Sacred smoke cleansing (copal, sage, rosemary, rue), Evergreen dry limpia, Agua Florida misting.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ail_embrujado",
+      "name": "Embrujado / Crossed Condition",
+      "alternate_names_json": [
+        "Embrujado",
+        "Hexed",
+        "Crossed",
+        "Witchcraft Attack"
+      ],
+      "nosology_domain": "cultural_folk_ailment",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "symptoms_and_etiology": "Intentional malevolent spiritual work or persistent crossed luck blocking health, relationships, and livelihood (Florez, pp. 71, 89–93).",
+      "traditional_interventions": "Hoodoo Uncrossing Bath, 13-Herb Crossroads Despojo, Double Action Reversing Candle, Ewe Ajeobale & Epo Ọbọ (Yorùbá).",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "ail_shadow_depletion",
+      "name": "Shadow Depletion",
+      "alternate_names_json": [
+        "Depleted Shadow",
+        "Spiritual Exhaustion"
+      ],
+      "nosology_domain": "spiritual_condition",
+      "tradition_id": "trad_brujeria_curanderismo",
+      "symptoms_and_etiology": "Exhaustion and weakening of one's spiritual twin/vital field from prolonged overwork, grief, or chronic stress (Florez, p. 72).",
+      "traditional_interventions": "Nature/Oxygen cleansing, Curandera's Restoration Water, Self-Care Oil, Sweetening Bath.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    }
+  ],
+  "materia": [
+    {
+      "id": "mat_cascarilla",
+      "name": "Cascarilla (Eggshell Chalk / Efún)",
+      "alternate_names_json": [
+        "Efún",
+        "Cascarilla",
+        "Eggshell Powder"
+      ],
+      "category": "mineral_clay_chalk",
+      "description": "Finely ground eggshell chalk used across Brujería, Espiritismo, and Lukumí; diasporic substitute for West/Central African white kaolin/bentonite clay (efún).",
+      "ritual_functions": "Purification, cooling, spiritual protection, drawing protective seals on thresholds and body.",
+      "substitutions_note": "Substitutes for Nigerian/Congolese white bentonite/kaolin clay (Florez, p. 80).",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_agua_florida",
+      "name": "Agua Florida (Florida Water)",
+      "alternate_names_json": [
+        "Florida Water",
+        "Agua de Florida"
+      ],
+      "category": "alcohol_cologne",
+      "description": "Iconic citrus-spice-floral spiritual cologne (traditionally Murray & Lanman or artisanal botanical infusions) central to Latin American & Caribbean Brujería and Espiritismo.",
+      "ritual_functions": "Energizing altars, bóveda cleansing, refreshing spirits, clearing spaces, quick personal limpias.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_everclear_alcohol",
+      "name": "High-Proof Neutral Grain Alcohol (Everclear 180–190 proof)",
+      "alternate_names_json": [
+        "Everclear",
+        "Caña",
+        "Aguardiente",
+        "Clairin"
+      ],
+      "category": "alcohol_cologne",
+      "description": "Solvent and preservative base for crafting artisanal Agua Floridas, spiritual perfumes, and mother botanical essences.",
+      "safety_note": "Highly flammable; keep away from open candle flames.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_ocean_river_spring_water",
+      "name": "Living Waters (Ocean, River, Spring, Rain Water)",
+      "alternate_names_json": [
+        "Agua de Mar",
+        "Agua de Río",
+        "Spring Water",
+        "Rain Water"
+      ],
+      "category": "water_liquid",
+      "description": "Natural waters gathered with respectful permission and matched to specific intentions (ocean for deep cleansing/Yemayá, river for flow/Oshún, spring for clarity/bóveda).",
+      "ritual_functions": "Libations, bóveda glasses, spiritual baths, oil lamps.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_black_soap_ose_dudu",
+      "name": "African Black Soap (Ọṣẹ Dúdú)",
+      "alternate_names_json": [
+        "Ọṣẹ Dúdú",
+        "Black Soap",
+        "Jabón Negro"
+      ],
+      "category": "soap",
+      "description": "Traditional West African plantain-ash and palm-kernel soap serving as the primary herbal carrier for Yorùbá Ifá àkọ́ṣẹ̀/medicinas.",
+      "ritual_functions": "Carrying pounded sacred leaves (ewé) for ritual bathing and destiny alignment.",
+      "source_id": "src_verger_ewe",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_candles_7day_taper",
+      "name": "Ritual Candles (7-Day Glass Vigil, Double-Action, Taper, Oil Lamp)",
+      "alternate_names_json": [
+        "Velón",
+        "7-Day Candle",
+        "Double Action Candle",
+        "Lámpara de Aceite"
+      ],
+      "category": "wax_candle",
+      "description": "Fixed, loaded, dressed, and petitioned candles/oil lamps used for focused prayer, reversing negativity, soul retrieval, and divinatory wax/soot reading.",
+      "safety_note": "Never leave burning candles unattended; place glass candles in heat-safe water basins away from alcohol sprays.",
+      "source_id": "src_modern_art_brujeria",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_calabash_bowls",
+      "name": "Painted Ceremonial Calabash / Coconut Bowls (Jícara / Igbá)",
+      "alternate_names_json": [
+        "Jícara",
+        "Igbá",
+        "Calabash Bowl"
+      ],
+      "category": "vessel_tool",
+      "description": "Hand-painted lacquered natural gourd/coconut bowls (jícara / igbá) used to hold water, offerings, herbs, and ritual washes.",
+      "source_id": "src_sample_field_photo",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_sulfur_imi_ojo",
+      "name": "Sulfur (Imí Ọjọ́)",
+      "alternate_names_json": [
+        "Imí Ọjọ́",
+        "Azufre",
+        "Brimstone"
+      ],
+      "category": "mineral_clay_chalk",
+      "description": "Mineral sulfur used in Ifá àkọ́ṣẹ̀ (Popoola #4 Èṣù Yangi consecration, #65 Ṣàngó rain-stopping lamp, #100 threshold prosperity soap).",
+      "safety_note": "Flammable and irritating to eyes/lungs; handle externally.",
+      "source_id": "src_popoola_101_medicinas",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_palm_oil_epo_pupa",
+      "name": "Red Palm Oil (Epo Pupa / Dendê / Manteca de Corojo)",
+      "alternate_names_json": [
+        "Epo Pupa",
+        "Azeite de Dendê",
+        "Corojo"
+      ],
+      "category": "oil_fat",
+      "description": "Unrefined red oil of Elaeis guineensis used to calm fiery divinities (Èṣù, Ògún, Ṣàngó, Ìyáàmì) and fuel ritual lamps; strictly taboo for Ọbàtálá/Oxalá (Awolalu, p. 166; Veiga, 2014, p. 71).",
+      "source_id": "src_awolalu_1979",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "mat_shea_butter_ori",
+      "name": "Shea Butter (Òrí / Manteca de Cacao)",
+      "alternate_names_json": [
+        "Òrí",
+        "Butyrospermum paradoxum",
+        "Shea Butter"
+      ],
+      "category": "oil_fat",
+      "description": "Cooling West African nut butter of Vitellaria paradoxa / Butyrospermum paradoxum ('Èrò ní ti òrí' — calm belongs to òrí; Verger #2, #254, #258).",
+      "source_id": "src_verger_ewe",
+      "access_policy_id": "pol_public_ref_no_ai"
+    }
+  ]
+}

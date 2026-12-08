@@ -1,0 +1,254 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://leaveshavememory.org/schemas/field_session_manifest.schema.json",
+  "title": "Leaves Have Memory Field Session Manifest",
+  "description": "Offline-first sidecar manifest (session.json) generated at Stage 0 during field audio-visual, photographic, and herbarium voucher collection.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "session_id",
+    "campaign_code",
+    "captured_at_iso",
+    "tradition_codes",
+    "languages_iso639_3",
+    "location",
+    "consent_summary",
+    "participants",
+    "files"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "session_id": {
+      "type": "string",
+      "description": "Globally unique session identifier (UUIDv7 or ULID preferred).",
+      "minLength": 8
+    },
+    "campaign_code": {
+      "type": "string",
+      "description": "Field campaign identifier (e.g., LHM-SITE01-2026-01, LHM-SITE02-2027-01)."
+    },
+    "captured_at_iso": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "tradition_codes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "enum": [
+          "haitian_vodou",
+          "benin_vodun",
+          "togo_vodun_ewe",
+          "yoruba_orisha_ifa",
+          "fa_divination",
+          "lukumi_orisha",
+          "palo_monte_kongo",
+          "abakua",
+          "candomble_ketu_nago",
+          "candomble_jeje",
+          "candomble_angola",
+          "umbanda",
+          "brujeria_curanderismo",
+          "hoodoo_rootwork",
+          "espiritismo",
+          "other_specified"
+        ]
+      }
+    },
+    "community_house": {
+      "type": "object",
+      "properties": {
+        "house_id": { "type": "string" },
+        "house_name": { "type": "string" },
+        "house_type": {
+          "type": "string",
+          "enum": ["ile", "terreiro", "sosyete", "temple", "family_lineage", "botanical_garden", "herbarium", "museum", "market", "community_org"]
+        },
+        "nation_or_lineage": { "type": "string" }
+      }
+    },
+    "languages_iso639_3": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z]{3}(-[a-zA-Z0-9]+)?$"
+      },
+      "examples": [["hat", "fra", "eng"], ["fon", "guw", "yor", "fra"], ["por", "yor"]]
+    },
+    "location": {
+      "type": "object",
+      "required": ["country_iso2", "region_name", "landscape_type", "geo_precision_policy"],
+      "properties": {
+        "country_iso2": { "type": "string", "pattern": "^[A-Z]{2}$" },
+        "region_name": { "type": "string" },
+        "municipality_name": { "type": "string" },
+        "landscape_type": {
+          "type": "string",
+          "enum": ["home_garden", "sacred_grove", "forest", "herb_market", "farm", "botanica_pharmacy", "religious_compound", "river_waterway", "coastal", "community_space", "museum_herbarium"]
+        },
+        "geo_precision_policy": {
+          "type": "string",
+          "enum": ["exact", "municipality_only", "region_only", "redacted_sacred"]
+        },
+        "raw_gps_vault_only": {
+          "type": ["object", "null"],
+          "description": "Populated ONLY if geo_precision_policy != 'redacted_sacred' AND contributor consented. Stripped from all public derivatives.",
+          "properties": {
+            "lat": { "type": "number", "minimum": -90, "maximum": 90 },
+            "lon": { "type": "number", "minimum": -180, "maximum": 180 },
+            "accuracy_m": { "type": "number", "minimum": 0 }
+          }
+        }
+      }
+    },
+    "consent_summary": {
+      "type": "object",
+      "required": ["consent_id", "consent_mode", "default_access_tier", "permissions"],
+      "properties": {
+        "consent_id": { "type": "string" },
+        "consent_mode": {
+          "type": "string",
+          "enum": ["written_signed", "oral_audio_recorded", "oral_video_recorded", "institutional_mou"]
+        },
+        "consent_artifact_filename": { "type": "string" },
+        "default_access_tier": {
+          "type": "string",
+          "enum": ["public", "community_limited", "private", "restricted"]
+        },
+        "tk_bc_labels": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "permissions": {
+          "type": "object",
+          "required": [
+            "allow_recording",
+            "allow_quotation",
+            "allow_translation",
+            "allow_publication",
+            "allow_exhibition",
+            "allow_teaching",
+            "allow_commercial_reuse",
+            "allow_ai_training"
+          ],
+          "properties": {
+            "allow_recording": { "type": "boolean" },
+            "allow_quotation": { "type": "boolean" },
+            "allow_translation": { "type": "boolean" },
+            "allow_publication": { "type": "boolean" },
+            "allow_exhibition": { "type": "boolean" },
+            "allow_teaching": { "type": "boolean" },
+            "allow_commercial_reuse": { "type": "boolean", "default": false },
+            "allow_ai_training": { "type": "boolean", "default": false }
+          }
+        },
+        "notes": { "type": "string" }
+      }
+    },
+    "non_documentation_events": {
+      "type": "array",
+      "description": "Explicit refusal / boundary decisions recorded WITHOUT capturing secret content.",
+      "items": {
+        "type": "object",
+        "required": ["boundary_category", "decided_by_role", "public_explanation"],
+        "properties": {
+          "boundary_category": {
+            "type": "string",
+            "enum": ["initiatory_secret", "trance_possession", "sacred_site_protection", "personal_privacy", "endangered_species", "historical_harm_review"]
+          },
+          "decided_by_role": { "type": "string" },
+          "public_explanation": { "type": "string" },
+          "recorded_at_iso": { "type": "string", "format": "date-time" }
+        }
+      }
+    },
+    "participants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["local_ref", "roles", "attribution_mode"],
+        "properties": {
+          "local_ref": { "type": "string" },
+          "person_id": { "type": ["string", "null"] },
+          "display_name": { "type": "string" },
+          "religious_title": { "type": "string" },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["priest_priestess", "diviner", "healer", "herbalist", "medicine_maker", "cultivator", "market_specialist", "birthworker", "elder", "apprentice", "botanist", "interviewer", "cinematographer", "audio_engineer", "translator"]
+            }
+          },
+          "age_cohort": { "type": "string" },
+          "ritual_seniority_years": { "type": ["integer", "null"] },
+          "authority_basis": { "type": "string" },
+          "attribution_mode": {
+            "type": "string",
+            "enum": ["named_with_title", "named_plain", "pseudonym", "community_attributed", "anonymous"]
+          }
+        }
+      }
+    },
+    "herbarium_vouchers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["voucher_code", "vernacular_name_spoken"],
+        "properties": {
+          "voucher_code": { "type": "string" },
+          "herbarium_institution": { "type": "string" },
+          "vernacular_name_spoken": { "type": "string" },
+          "tentative_binomial": { "type": "string" },
+          "related_filenames": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["relative_path", "media_kind", "sha256", "size_bytes"],
+        "properties": {
+          "relative_path": { "type": "string" },
+          "media_kind": {
+            "type": "string",
+            "enum": ["video_master", "audio_master", "photo_raw", "photo_jpeg", "consent_audio", "consent_scan", "field_notes", "herbarium_scan"]
+          },
+          "sha256": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+          "size_bytes": { "type": "integer", "minimum": 1 },
+          "device_id": { "type": "string" },
+          "smpte_timecode_start": { "type": "string" },
+          "access_tier_override": {
+            "type": ["string", "null"],
+            "enum": ["public", "community_limited", "private", "restricted", null]
+          },
+          "permission_overrides": {
+            "type": ["object", "null"],
+            "description": "Optional per-file override of session-level granular permissions."
+          },
+          "segment_restrictions": {
+            "type": "array",
+            "description": "Pre-flagged timecoded segments requiring redaction or tighter tier.",
+            "items": {
+              "type": "object",
+              "required": ["start_ms", "end_ms", "action", "reason"],
+              "properties": {
+                "start_ms": { "type": "integer", "minimum": 0 },
+                "end_ms": { "type": "integer", "minimum": 1 },
+                "action": { "type": "string", "enum": ["mute_audio", "blur_video", "trim_segment", "restrict_only"] },
+                "reason": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
