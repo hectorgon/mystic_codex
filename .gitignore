@@ -221,6 +221,12 @@ __marimo__/
 corpus/
 corpus_index/
 
+# Leaves Have Memory local full corpus & generated SQLite databases
+leaves_have_memory/data/local_extracted/
+leaves_have_memory/data/*.db
+leaves_have_memory/data/*.db-wal
+leaves_have_memory/data/*.db-shm
+
 # Local workspace temporary files
 scratch/
 output/

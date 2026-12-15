@@ -1,0 +1,673 @@
+{
+  "_bundle_meta": {
+    "bundle": "00_governance_people_places",
+    "scope": "public_fair_use_sample",
+    "note": "Unpublished project collaborators and planned field partners are generalized to institutional/role placeholders for public review."
+  },
+  "traditions": [
+    {
+      "id": "trad_brujeria_curanderismo",
+      "name": "Diasporic Brujería & Curanderismo",
+      "native_name": "Brujería / Curanderismo",
+      "region_origin": "Americas & Caribbean Diaspora (Mexican, Ecuadorian, Afro-Caribbean, North American)",
+      "tradition_family": "afro_diasporic_syncretic",
+      "primary_languages": [
+        "spa",
+        "eng"
+      ],
+      "description": "Living diasporic healing, herbalism, candle working, spiritual baths, and ancestral veneration documented by Baba Lou Florez in The Modern Art of Brujería (2022), explicitly distinguishing lineage-grounded practices from commercial appropriation."
+    },
+    {
+      "id": "trad_lukumi_orisha",
+      "name": "Lukumí / Regla de Ocha (Afro-Cuban Orisha)",
+      "native_name": "Regla de Ocha / Lukumí",
+      "region_origin": "Cuba & Afro-Cuban Diaspora (rooted in Yorùbáland)",
+      "tradition_family": "afro_caribbean",
+      "primary_languages": [
+        "spa",
+        "yor"
+      ],
+      "description": "Afro-Cuban Orisha religious and ethnobotanical tradition centering omiero consecration, Orisha plant ownership, Odù Ifá correlates, and ritual taboos (èèwọ̀), as documented in Quiros-Moran (2003) and De La Torre."
+    },
+    {
+      "id": "trad_palo_monte",
+      "name": "Palo Monte / Reglas de Congo",
+      "native_name": "Palo Mayombe / Briyumba / Kimbisa",
+      "region_origin": "Cuba (rooted in Kongo / Central Africa)",
+      "tradition_family": "afro_caribbean",
+      "primary_languages": [
+        "spa",
+        "kon"
+      ],
+      "description": "Afro-Cuban Kongo-derived tradition working with Nkisi, Nganga, forest woods (palos), and fierce protective/cleansing botanicals distinct from Lukumí omiero rules."
+    },
+    {
+      "id": "trad_abakua",
+      "name": "Abakuá",
+      "native_name": "Abakuá",
+      "region_origin": "Cuba (rooted in Cross River Ékpè / Nigeria–Cameroon)",
+      "tradition_family": "afro_caribbean",
+      "primary_languages": [
+        "spa",
+        "efi"
+      ],
+      "description": "Afro-Cuban initiatory brotherhood descending from Cross River Ékpè societies, retaining distinct sacred plant protocols (e.g., Ceiba, Siguaraya, Palma Real)."
+    },
+    {
+      "id": "trad_umbanda",
+      "name": "Umbanda (Afro-Brazilian)",
+      "native_name": "Umbanda",
+      "region_origin": "Brazil",
+      "tradition_family": "afro_brazilian",
+      "primary_languages": [
+        "por",
+        "yor"
+      ],
+      "description": "Afro-Brazilian religious tradition integrating Orixás, Caboclos, Pretos Velhos, Exus, and Pombagiras with distinctive Brazilian herbalism (banhos de descarrego, defumações, herbs of Exu)."
+    },
+    {
+      "id": "trad_candomble_ketu",
+      "name": "Candomblé Ketu / Nagô",
+      "native_name": "Candomblé Ketu / Nagô",
+      "region_origin": "Bahia, Brazil (rooted in Yorùbáland / Kétou)",
+      "tradition_family": "afro_brazilian",
+      "primary_languages": [
+        "por",
+        "yor"
+      ],
+      "description": "Afro-Brazilian Orisha tradition anchored in Bahian terreiros preserving Yorùbá liturgy, xirê, axé, and ewé herbalism."
+    },
+    {
+      "id": "trad_candomble_angola",
+      "name": "Candomblé Angola (Bantu)",
+      "native_name": "Candomblé Angola",
+      "region_origin": "Bahia, Brazil (rooted in Kongo-Angola Bantu traditions)",
+      "tradition_family": "afro_brazilian",
+      "primary_languages": [
+        "por",
+        "kmb",
+        "kon"
+      ],
+      "description": "Bantu-rooted Bahian Candomblé nation (e.g., Tumba Junsara) venerating Nkisis / Inquices such as Mavambo, carefully distinguished from Ketu/Nagô lineages."
+    },
+    {
+      "id": "trad_yoruba_orisha_ifa",
+      "name": "Yorùbá Òrìṣà & Ifá (West Africa)",
+      "native_name": "Ìṣẹ̀ṣe / Ifá / Òrìṣà",
+      "region_origin": "Nigeria & Benin (Ilé-Ifẹ̀, Ọ̀yọ́, Ejigbo, Kétou)",
+      "tradition_family": "west_african_indigenous",
+      "primary_languages": [
+        "yor",
+        "eng"
+      ],
+      "description": "Indigenous Yorùbá religious, divinatory (Ifá / Odù Ifá), and ethnobotanical (Ewé / Àkọ́ṣẹ̀ / Ọfọ̀) knowledge systems centered on Àṣẹ, Òrìṣà, Ìyáàmì, and ancestral lineage."
+    },
+    {
+      "id": "trad_haitian_vodou",
+      "name": "Haitian Vodou",
+      "native_name": "Vodou Ayisyen",
+      "region_origin": "Haiti & Haitian Diaspora",
+      "tradition_family": "afro_caribbean",
+      "primary_languages": [
+        "hat",
+        "fra",
+        "eng"
+      ],
+      "description": "Haitian religious and healing tradition uniting West and Central African nations (Rada, Petwo, Kongo, Gede, Nago) with Lwa veneration, fèy (leaves), herbal baths, and birthworker knowledge."
+    },
+    {
+      "id": "trad_benin_vodun",
+      "name": "Beninese Vodun & Fá",
+      "native_name": "Vodun / Fá",
+      "region_origin": "Southern Benin & Togo",
+      "tradition_family": "west_african_indigenous",
+      "primary_languages": [
+        "fon",
+        "guw",
+        "yor",
+        "fra"
+      ],
+      "description": "Indigenous Vodun and Fá divinatory and botanical traditions of southern Benin and Togo, anchored in sacred groves, temples, and hereditary lineages."
+    },
+    {
+      "id": "trad_hoodoo_rootwork",
+      "name": "Hoodoo / African American Rootwork",
+      "native_name": "Hoodoo / Conjure / Rootwork",
+      "region_origin": "American South & North American Diaspora",
+      "tradition_family": "afro_diasporic_syncretic",
+      "primary_languages": [
+        "eng"
+      ],
+      "description": "African American folk healing, botanical conjure, uncrossing baths, root work (High John, Low John, Jezebel, Devil's Shoestring), and candle traditions cited in Florez (2022)."
+    },
+    {
+      "id": "trad_espiritismo",
+      "name": "Espiritismo (Bóveda & Spiritist Tradition)",
+      "native_name": "Espiritismo Cruzado / Mesa Blanca",
+      "region_origin": "Caribbean & Latin American Diaspora (Cuba, Puerto Rico, US)",
+      "tradition_family": "afro_diasporic_syncretic",
+      "primary_languages": [
+        "spa",
+        "eng"
+      ],
+      "description": "Caribbean and diasporic ancestral spiritist practice centered on the bóveda altar, glasses of water, Sunday service prayers, and floral/herbal spiritual cleansings."
+    },
+    {
+      "id": "trad_guarani_mbya",
+      "name": "Guarani Mbyá Indigenous Tradition",
+      "native_name": "Tekoa / Guarani Mbyá",
+      "region_origin": "Brazil, Paraguay & Southern Cone",
+      "tradition_family": "indigenous_americas",
+      "primary_languages": [
+        "grn",
+        "por"
+      ],
+      "description": "Living Indigenous forest cosmology documented via writer Olívio Jekupé in Cândido (2024), distinguishing forest guardian Jaxy Jaterê and sacred tobacco (pety/petyngua) from Yorùbá Òsányìn."
+    }
+  ],
+  "communities_houses": [
+    {
+      "id": "house_archive_host_org",
+      "name": "Leaves Have Memory Digital Archive Initiative",
+      "house_type": "community_org",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "nation_or_lineage": "Transatlantic Cultural Preservation",
+      "country_iso2": "US",
+      "region_name": "North America",
+      "description": "Host archival stewardship initiative coordinating multilingual ethnobotanical documentation."
+    },
+    {
+      "id": "house_partner_terreiro_bahia",
+      "name": "Partner Candomblé Terreiro (Bahia — Anonymized Sample)",
+      "house_type": "terreiro",
+      "tradition_id": "trad_candomble_ketu",
+      "nation_or_lineage": "Ketu / Nagô",
+      "country_iso2": "BR",
+      "region_name": "Bahia, Brazil",
+      "description": "Generalized partner terreiro placeholder demonstrating community_limited house governance."
+    },
+    {
+      "id": "house_tumba_junsara",
+      "name": "Terreiro Tumba Junsara (Published Historical Reference)",
+      "house_type": "terreiro",
+      "tradition_id": "trad_candomble_angola",
+      "nation_or_lineage": "Angola (Bantu)",
+      "country_iso2": "BR",
+      "region_name": "Salvador, Bahia, Brazil",
+      "description": "Historic Angola-nation Candomblé house referenced in published scholarship (Veiga, 2020)."
+    },
+    {
+      "id": "house_partner_museum_west_africa",
+      "name": "Partner Heritage Museum (West Africa — Anonymized Sample)",
+      "house_type": "museum",
+      "tradition_id": "trad_benin_vodun",
+      "nation_or_lineage": "West African Cultural Heritage",
+      "country_iso2": "BJ",
+      "region_name": "Southern Benin",
+      "description": "Generalized museum partner placeholder illustrating exhibition & repatriation interoperability."
+    },
+    {
+      "id": "house_partner_herbarium_west_africa",
+      "name": "Partner University Herbarium (West Africa — Anonymized Sample)",
+      "house_type": "herbarium",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "nation_or_lineage": "Botanical Voucher Partner",
+      "country_iso2": "NG",
+      "region_name": "Southwestern Nigeria",
+      "description": "Generalized herbarium partner placeholder supporting voucher-confirmed plant determinations."
+    },
+    {
+      "id": "house_partner_diaspora_network",
+      "name": "Diaspora Birthworkers & Vodou Culture Keepers (Anonymized Sample)",
+      "house_type": "sosyete",
+      "tradition_id": "trad_haitian_vodou",
+      "nation_or_lineage": "Haitian Vodou / Diaspora",
+      "country_iso2": "US",
+      "region_name": "Southeastern United States",
+      "description": "Generalized community partner placeholder demonstrating Community Return Package tracking."
+    }
+  ],
+  "people": [
+    {
+      "id": "person_archive_steward",
+      "display_name": "Digital Archive Steward (Role Placeholder)",
+      "religious_title": null,
+      "roles_json": [
+        "interviewer"
+      ],
+      "age_cohort": "adult",
+      "ritual_seniority_note": "Technical and archival governance custodian.",
+      "authority_basis": "Archival engineering and consent stewardship",
+      "attribution_mode": "community_attributed",
+      "affiliation_summary": "Leaves Have Memory Digital Archive",
+      "biography": "Anonymized stewardship role used for revision-ledger audit records in the public sample."
+    },
+    {
+      "id": "person_house_elder_sample",
+      "display_name": "Presiding House Elder (Anonymized Sample Contributor)",
+      "religious_title": "Babalorixá / Presiding Elder",
+      "roles_json": [
+        "priest_priestess",
+        "elder"
+      ],
+      "age_cohort": "elder",
+      "ritual_seniority_years": 25,
+      "ritual_seniority_note": "Demonstrates distinction between chronological age and ritual seniority.",
+      "authority_basis": "Initiated lineage leadership",
+      "attribution_mode": "community_attributed",
+      "affiliation_summary": "Partner Candomblé Terreiro (Bahia — Anonymized Sample)",
+      "biography": "Placeholder elder authority illustrating community_limited governance and refusal logs."
+    },
+    {
+      "id": "person_lou_florez",
+      "display_name": "Lou Florez",
+      "religious_title": "Published Author & Practitioner",
+      "roles_json": [
+        "priest_priestess",
+        "herbalist"
+      ],
+      "age_cohort": "adult",
+      "ritual_seniority_note": "Published author of The Modern Art of Brujería (Ulysses Press, 2022).",
+      "authority_basis": "Published monograph author",
+      "attribution_mode": "named_plain",
+      "affiliation_summary": "Published Reference Author",
+      "biography": "Author of The Modern Art of Brujería (2022), cited here for fair-use schema prototyping."
+    },
+    {
+      "id": "person_dalia_quiros_moran",
+      "display_name": "Dalia Quiros-Moran",
+      "religious_title": null,
+      "roles_json": [
+        "herbalist"
+      ],
+      "age_cohort": "adult",
+      "ritual_seniority_note": "Published ethnobotanical author.",
+      "authority_basis": "Author of Guide to Afro-Cuban Herbalism (2003)",
+      "attribution_mode": "named_plain",
+      "affiliation_summary": "Published Reference Author",
+      "biography": "Author of Guide to Afro-Cuban Herbalism (2003)."
+    },
+    {
+      "id": "person_pierre_verger",
+      "display_name": "Pierre Fatumbi Verger",
+      "religious_title": "Babaláwo / Ethnographer",
+      "roles_json": [
+        "priest_priestess",
+        "botanist",
+        "interviewer"
+      ],
+      "age_cohort": "elder",
+      "ritual_seniority_note": "Initiated Babaláwo (Kétou, 1953) and ethnobotanist.",
+      "authority_basis": "Author of Ewé: The Use of Plants in Yoruba Society (1995)",
+      "attribution_mode": "named_with_title",
+      "affiliation_summary": "Published Reference Author (Historical)",
+      "biography": "Author of Ewé (1995) and Orixás (1981)."
+    },
+    {
+      "id": "person_solagbade_popoola",
+      "display_name": "Chief Solagbade Popoola",
+      "religious_title": "Babaláwo / Chief",
+      "roles_json": [
+        "priest_priestess",
+        "diviner",
+        "medicine_maker"
+      ],
+      "age_cohort": "elder",
+      "ritual_seniority_note": "Senior Yorùbá Babaláwo and published Ifá author.",
+      "authority_basis": "Author of 101 Medicinas de Ifá (2015)",
+      "attribution_mode": "named_with_title",
+      "affiliation_summary": "Published Reference Author",
+      "biography": "Documented Ifá àkọ́ṣẹ̀ and oògùn preparations anchored to Odù Ifá."
+    },
+    {
+      "id": "person_rychelmy_veiga_author",
+      "display_name": "Rychelmy Imbiriba Veiga",
+      "religious_title": "Babalorixá / Scholar",
+      "roles_json": [
+        "priest_priestess",
+        "interviewer"
+      ],
+      "age_cohort": "adult",
+      "ritual_seniority_note": "Published scholar (UFBA 2014; Revista Calundu 2020).",
+      "authority_basis": "Published peer-reviewed article (DOI 10.26512/revistacalundu.v4i2.35815) and Master's thesis",
+      "attribution_mode": "named_with_title",
+      "affiliation_summary": "Published Scholarly Author",
+      "biography": "Author of 'Orisha or Devil: The Construction of Exu's Image in Brazil' (2020) and Pai Procópio thesis (2014)."
+    },
+    {
+      "id": "person_marcelo_candido",
+      "display_name": "Marcelo Cândido (Òsányìnwumi)",
+      "religious_title": "Bàbálósányìn",
+      "roles_json": [
+        "priest_priestess",
+        "herbalist"
+      ],
+      "age_cohort": "adult",
+      "ritual_seniority_note": "Author of Òsányìn: Origem, Mitos, Epítetos e Sincretismo (2024).",
+      "authority_basis": "Published monograph (ISBN 978-65-01-07709-3)",
+      "attribution_mode": "named_with_title",
+      "affiliation_summary": "Published Reference Author",
+      "biography": "Documents Ilé-Ifẹ̀ Egbéwolé Òsányìn lineage in contrast with Brazilian syncretism."
+    },
+    {
+      "id": "person_oluwo_asapeola",
+      "display_name": "Olúwo Bàbálósányìn Àsápèòlá Ọmọ-ọ̀dọ̀ Àgbà",
+      "religious_title": "Olúwo Bàbálósányìn",
+      "roles_json": [
+        "priest_priestess",
+        "herbalist",
+        "elder"
+      ],
+      "age_cohort": "adult",
+      "ritual_seniority_years": 41,
+      "ritual_seniority_note": "Age 46 chronologically, initiated at age 5 (41 years ritual seniority) as published in Cândido (2024).",
+      "authority_basis": "Published primary oral authority in Cândido (2024)",
+      "attribution_mode": "named_with_title",
+      "affiliation_summary": "Egbéwolé Òsányìn Lineage (Cited via Cândido, 2024)",
+      "biography": "Cited in published scholarship illustrating the distinction between chronological age and ritual seniority."
+    },
+    {
+      "id": "person_ecuadorian_curandera",
+      "display_name": "Unnamed Ecuadorian Curandera (Cited in Florez, 2022)",
+      "religious_title": "Curandera",
+      "roles_json": [
+        "healer",
+        "herbalist",
+        "elder"
+      ],
+      "age_cohort": "elder",
+      "ritual_seniority_note": "Traditional curandera cited with anonymous attribution in Florez (2022, pp. 166–170).",
+      "authority_basis": "Ecuadorian curanderismo lineage (cited in published monograph)",
+      "attribution_mode": "anonymous",
+      "affiliation_summary": "Ecuadorian Curanderismo Lineage",
+      "biography": "Illustrates anonymous attribution and consented diasporic plant substitution."
+    },
+    {
+      "id": "person_awolalu",
+      "display_name": "J. Omosade Awolalu",
+      "religious_title": null,
+      "roles_json": [
+        "interviewer"
+      ],
+      "age_cohort": "elder",
+      "ritual_seniority_note": "Published scholar of African Traditional Religion.",
+      "authority_basis": "Author of Yoruba Beliefs and Sacrificial Rites (Longman, 1979)",
+      "attribution_mode": "named_plain",
+      "affiliation_summary": "Published Reference Author",
+      "biography": "Author of Yoruba Beliefs and Sacrificial Rites (1979)."
+    }
+  ],
+  "person_lineage_affiliations": [
+    {
+      "id": "aff_steward_host",
+      "person_id": "person_archive_steward",
+      "community_id": "house_archive_host_org",
+      "tradition_id": "trad_yoruba_orisha_ifa",
+      "role_in_house": "Archive Steward",
+      "notes": "Sample institutional affiliation."
+    },
+    {
+      "id": "aff_elder_terreiro",
+      "person_id": "person_house_elder_sample",
+      "community_id": "house_partner_terreiro_bahia",
+      "tradition_id": "trad_candomble_ketu",
+      "role_in_house": "Presiding Elder",
+      "notes": "Sample community_limited affiliation."
+    }
+  ],
+  "consent_records": [
+    {
+      "id": "consent_published_reference_no_ai",
+      "contributor_person_id": "person_archive_steward",
+      "community_id": "house_archive_host_org",
+      "consent_mode": "published_text_citation",
+      "consent_date": "2026-01-01",
+      "allow_recording": 1,
+      "allow_quotation": 1,
+      "allow_translation": 1,
+      "allow_publication": 1,
+      "allow_exhibition": 1,
+      "allow_teaching": 1,
+      "allow_commercial_reuse": 0,
+      "allow_ai_training": 0,
+      "attribution_mode": "named_plain",
+      "status": "active",
+      "notes": "Default fair-use policy for published bibliographic excerpts: educational citation permitted; commercial reuse and AI training explicitly denied (allow_ai_training = 0)."
+    },
+    {
+      "id": "consent_open_teaching_ai_optin",
+      "contributor_person_id": "person_archive_steward",
+      "community_id": "house_archive_host_org",
+      "consent_mode": "institutional_mou",
+      "consent_date": "2026-01-01",
+      "allow_recording": 1,
+      "allow_quotation": 1,
+      "allow_translation": 1,
+      "allow_publication": 1,
+      "allow_exhibition": 1,
+      "allow_teaching": 1,
+      "allow_commercial_reuse": 0,
+      "allow_ai_training": 1,
+      "attribution_mode": "community_attributed",
+      "status": "active",
+      "notes": "Explicitly opted-in open architectural metadata & multilingual taxonomy descriptors cleared for ASR/search lexicon improvement."
+    },
+    {
+      "id": "consent_community_terreiro_only",
+      "contributor_person_id": "person_house_elder_sample",
+      "community_id": "house_partner_terreiro_bahia",
+      "consent_mode": "oral_audio_recorded",
+      "consent_date": "2026-01-01",
+      "allow_recording": 1,
+      "allow_quotation": 0,
+      "allow_translation": 1,
+      "allow_publication": 0,
+      "allow_exhibition": 0,
+      "allow_teaching": 1,
+      "allow_commercial_reuse": 0,
+      "allow_ai_training": 0,
+      "attribution_mode": "community_attributed",
+      "status": "active",
+      "notes": "Synthetic governance fixture illustrating community_limited isolation."
+    },
+    {
+      "id": "consent_legacy_av_pending",
+      "contributor_person_id": null,
+      "community_id": "house_archive_host_org",
+      "consent_mode": "legacy_pending_clearance",
+      "consent_date": "2026-01-01",
+      "allow_recording": 1,
+      "allow_quotation": 0,
+      "allow_translation": 0,
+      "allow_publication": 0,
+      "allow_exhibition": 0,
+      "allow_teaching": 0,
+      "allow_commercial_reuse": 0,
+      "allow_ai_training": 0,
+      "attribution_mode": "anonymous",
+      "status": "active",
+      "notes": "Synthetic governance fixture for unverified legacy AV and raw EXIF GPS media held in sealed restricted vault."
+    }
+  ],
+  "access_policies": [
+    {
+      "id": "pol_public_ref_no_ai",
+      "policy_label": "Public Scholarly Fair-Use Citation (No Commercial / No AI Training)",
+      "access_tier": "public",
+      "consent_record_id": "consent_published_reference_no_ai",
+      "owner_community_id": "house_archive_host_org",
+      "primary_contributor_id": "person_archive_steward",
+      "allow_public_stub": 1,
+      "tk_bc_labels_json": [
+        "TK A",
+        "TK NC",
+        "BC P"
+      ],
+      "revocation_status": "active",
+      "rationale": "Published bibliographic references and brief fair-use excerpts; excluded from AI training."
+    },
+    {
+      "id": "pol_public_open_ai_optin",
+      "policy_label": "Public Open Educational Metadata (AI Opt-In)",
+      "access_tier": "public",
+      "consent_record_id": "consent_open_teaching_ai_optin",
+      "owner_community_id": "house_archive_host_org",
+      "primary_contributor_id": "person_archive_steward",
+      "allow_public_stub": 1,
+      "tk_bc_labels_json": [
+        "TK A",
+        "TK NC",
+        "BC CL"
+      ],
+      "revocation_status": "active",
+      "rationale": "Open project architecture principles and general taxonomy descriptors opted in for search/ASR testing."
+    },
+    {
+      "id": "pol_community_limited_house",
+      "policy_label": "Community-Limited House Teaching Only",
+      "access_tier": "community_limited",
+      "consent_record_id": "consent_community_terreiro_only",
+      "owner_community_id": "house_partner_terreiro_bahia",
+      "primary_contributor_id": "person_house_elder_sample",
+      "allow_public_stub": 0,
+      "tk_bc_labels_json": [
+        "TK CO",
+        "TK C",
+        "TK NC"
+      ],
+      "revocation_status": "active",
+      "rationale": "Visible only to authenticated house members and stewards; hidden from public views and FTS5."
+    },
+    {
+      "id": "pol_restricted_legacy_vault",
+      "policy_label": "Restricted Archival Vault (Pending Clearance / Sacred Protection)",
+      "access_tier": "restricted",
+      "consent_record_id": "consent_legacy_av_pending",
+      "owner_community_id": "house_archive_host_org",
+      "primary_contributor_id": null,
+      "allow_public_stub": 0,
+      "tk_bc_labels_json": [
+        "TK S",
+        "BC C"
+      ],
+      "revocation_status": "active",
+      "rationale": "Sealed vault policy for unverified legacy AV, raw GPS media, and initiatory boundaries."
+    }
+  ],
+  "non_documentation_log": [
+    {
+      "id": "nondoc_omiero_initiatory_chants",
+      "session_ref": "PROTOCOL-OMIERO-01",
+      "tradition_id": "trad_lukumi_orisha",
+      "community_id": "house_archive_host_org",
+      "decided_by_person_id": "person_house_elder_sample",
+      "decided_by_role": "Lineage Elder / Ritual Custodian",
+      "boundary_category": "initiatory_secret",
+      "public_explanation": "Oath-bound initiatory omiero songs and internal temple procedures are intentionally excluded; only general ethnobotanical plant roles and gathering ethics are documented.",
+      "decided_at": "2026-01-01"
+    },
+    {
+      "id": "nondoc_trance_photography_review",
+      "session_ref": "PROTOCOL-VISUAL-01",
+      "tradition_id": "trad_candomble_ketu",
+      "community_id": "house_partner_terreiro_bahia",
+      "decided_by_person_id": "person_house_elder_sample",
+      "decided_by_role": "Presiding Elder",
+      "boundary_category": "trance_possession",
+      "public_explanation": "Unconsented filming of initiates in sacred trance states or private internal offerings is prohibited under field protocol; historical photographs require lineage context.",
+      "decided_at": "2026-01-01"
+    }
+  ],
+  "return_packages": [
+    {
+      "id": "ret_pkg_diaspora_sample",
+      "community_id": "house_partner_diaspora_network",
+      "recipient_person_id": null,
+      "package_title": "Community Return Collection Template (Offline Bilingual Bundle)",
+      "delivery_medium": "encrypted_usb",
+      "included_record_count": 0,
+      "status": "planned",
+      "notes": "Offline self-contained HTML media player, subtitled oral histories, printable multilingual plant cards, and consent copies."
+    }
+  ],
+  "places": [
+    {
+      "id": "place_diaspora_urban_sample",
+      "name": "North American Urban Diaspora Region (Generalized Macro Site)",
+      "country_iso2": "US",
+      "region_name": "Southeastern United States",
+      "municipality_name": null,
+      "landscape_type": "urban_diaspora",
+      "geo_precision_policy": "region_only",
+      "public_lat": null,
+      "public_lon": null,
+      "ecological_notes": "Subtropical home gardens, community spaces, and neighborhood botánicas.",
+      "access_policy_id": "pol_public_open_ai_optin"
+    },
+    {
+      "id": "place_west_africa_vodun_sample",
+      "name": "Southern Benin Vodun & Fá Corridor (Generalized Region)",
+      "country_iso2": "BJ",
+      "region_name": "Southern Benin",
+      "municipality_name": null,
+      "landscape_type": "region_macro",
+      "geo_precision_policy": "region_only",
+      "public_lat": null,
+      "public_lon": null,
+      "ecological_notes": "Coastal wetlands, herbal markets, and heritage museum collections.",
+      "access_policy_id": "pol_public_open_ai_optin"
+    },
+    {
+      "id": "place_bahia_region",
+      "name": "Bahia, Brazil (Atlantic Forest & Terreiro Region)",
+      "country_iso2": "BR",
+      "region_name": "Bahia",
+      "municipality_name": null,
+      "landscape_type": "religious_compound",
+      "geo_precision_policy": "region_only",
+      "public_lat": null,
+      "public_lon": null,
+      "ecological_notes": "Atlantic Forest (Mata Atlântica) zone; exact compound coordinates excluded from public export.",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "place_sw_nigeria_region",
+      "name": "Southwestern Nigeria (Yorùbá Ethnobotanical Region)",
+      "country_iso2": "NG",
+      "region_name": "Southwestern Nigeria",
+      "municipality_name": null,
+      "landscape_type": "region_macro",
+      "geo_precision_policy": "region_only",
+      "public_lat": null,
+      "public_lon": null,
+      "ecological_notes": "Rainforest and derived savanna botanical range documented in Verger (1995) and Awolalu (1979).",
+      "access_policy_id": "pol_public_open_ai_optin"
+    },
+    {
+      "id": "place_cuba_macro",
+      "name": "Cuba (Afro-Cuban Lukumí, Palo & Abakuá Region)",
+      "country_iso2": "CU",
+      "region_name": "Cuba",
+      "municipality_name": null,
+      "landscape_type": "region_macro",
+      "geo_precision_policy": "region_only",
+      "public_lat": null,
+      "public_lon": null,
+      "ecological_notes": "Caribbean island ethnobotanical range documented in Quiros-Moran (2003) and Cabrera (2004).",
+      "access_policy_id": "pol_public_ref_no_ai"
+    },
+    {
+      "id": "place_sacred_grove_redacted_demo",
+      "name": "Protected Sacred Forest Harvest Site (Coordinates Redacted)",
+      "country_iso2": "BJ",
+      "region_name": "West Africa",
+      "municipality_name": null,
+      "landscape_type": "sacred_grove",
+      "geo_precision_policy": "redacted_sacred",
+      "public_lat": null,
+      "public_lon": null,
+      "ecological_notes": "Demonstrates protected-location policy: public_lat and public_lon remain strictly NULL.",
+      "access_policy_id": "pol_restricted_legacy_vault"
+    }
+  ]
+}
